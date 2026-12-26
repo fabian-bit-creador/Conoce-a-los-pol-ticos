@@ -1,4 +1,4 @@
-import { h, marca, alVer, num, pct, fecha, mes, plano, militancia, nomPartido, asistencia, conJustificacion, participa, mediana, colorPacto, ordenPacto, PACTOS, pesos, plural, enlace, fuentes, listar } from "../util.js";
+import { h, marca, alVer, num, pct, fecha, mes, plano, militancia, nomPartido, asistencia, conJustificacion, recienLlega, asumio, participa, mediana, colorPacto, ordenPacto, PACTOS, pesos, plural, enlace, fuentes, listar } from "../util.js";
 import { cargar } from "../datos.js";
 import { buscador } from "../buscador.js";
 import { hemiciclo, leyendaPactos, gruposAsistencia, mapaVotos, columnas, barra, barras, tramosVoto, porPartido, leyendaVotos, OPCION, comoVoto } from "../graficos.js";
@@ -27,7 +27,7 @@ export function porPartes(items, fila, { paso = 40, clase = "", vacio = "No hay 
 
 export async function resumen() {
   const [D, S, C] = await cargar("diputados", "senadores", "congreso");
-  const V = D.filter((d) => !d.hasta), con = V.filter((d) => !d.reemplazo);
+  const V = D.filter((d) => !d.hasta), con = V.filter((d) => !recienLlega(d));
   let pd = [], ps = [];
   const mapa = mapaVotos(V), asis = gruposAsistencia(con);
   const pr = C.proyectos, maxV = C.mas_votados[0][2];
@@ -52,8 +52,8 @@ export async function resumen() {
     h("section", { class: "seccion" }, h("div", { class: "caja dos" },
       h("div", {}, h("div", { class: "enc" }, h("h2", {}, "Por qué faltan"), h("p", {}, `Motivos registrados para las ${num(tot)} inasistencias de toda la Cámara. No los mostramos por persona porque pueden revelar datos de salud.`)),
         barras(aus.slice(0, 7).map(([t, n], i) => barra(t.replace("Permiso por motivos particulares sin goce de Dieta", "Permiso sin sueldo por motivos particulares").replace("Permiso especial Comités Parlamentarios", "Permiso especial de los comités").replace("Misión oficial con aviso de salida del país", "Misión oficial en el extranjero").replace("Parental", "parental"), num(n), n / aus[0][1], { i })))),
-      h("div", {}, h("div", { class: "enc" }, h("h2", {}, "Votaciones por mes"), h("p", {}, `La sala votó ${num(C.votaciones)} veces. En gris, las ${num(C.votaciones_presupuesto)} votaciones del Presupuesto 2027, que se revisa partida por partida.`)),
-        columnas(C.por_mes, { parte: C.presupuesto_mes, etiqueta: (m, w) => (w < 46 ? mes(m).slice(0, 3) : mes(m).slice(0, 3)), texto: (d) => [h("b", {}, `${mes(d[0])} de 2026`), `${num(d[1])} votaciones`, C.presupuesto_mes?.[d[0]] ? h("span", {}, h("br"), `${num(C.presupuesto_mes[d[0]])} del Presupuesto`) : ""] }), fuentes([CAMARA])))),
+      h("div", {}, h("div", { class: "enc" }, h("h2", {}, "Votaciones por mes"), h("p", {}, `La sala votó ${num(C.votaciones)} veces. En gris, las ${num(C.votaciones_presupuesto)} votaciones del Presupuesto 2027, que se revisa partida por partida.${C.por_mes.length > 12 ? " El gráfico muestra los últimos 12 meses." : ""}`)),
+        columnas(C.por_mes.slice(-12), { parte: C.presupuesto_mes, etiqueta: (m, w) => (w < 46 ? mes(m).slice(0, 3) : mes(m).slice(0, 3)), texto: (d) => [h("b", {}, `${mes(d[0])} de ${d[0].slice(0, 4)}`), `${num(d[1])} votaciones`, C.presupuesto_mes?.[d[0]] ? h("span", {}, h("br"), `${num(C.presupuesto_mes[d[0]])} del Presupuesto`) : ""] }), fuentes([CAMARA])))),
 
     h("section", { class: "seccion" }, h("div", { class: "caja dos" },
       h("div", {}, h("div", { class: "enc" }, h("h2", {}, "Presentar no es aprobar"), h("p", {}, "Una moción es un proyecto que presentan parlamentarios. Un mensaje es un proyecto que envía la Presidencia, que además maneja las urgencias.")),
@@ -72,7 +72,7 @@ export async function diputados() {
   const cuenta = h("p", { class: "nota", role: "status" });
   const l = porPartes([], (d) => h("li", {}, h("a", { class: "item", href: `#diputado-${d.id}` }, h("i", { class: "punto", style: { "--c": colorPacto(d.pa) } }),
     h("span", { class: "q" }, h("strong", {}, d.n), h("small", {}, `${militancia(d.p, d.c)}. Distrito ${d.d}`)),
-    h("span", { class: "v" }, d.reemplazo ? "Asumió en dic." : pct(asistencia(d)), h("small", {}, conJustificacion(d) ? "asistencia, con justificación" : "asistencia")), h("span", { class: "v" }, num(suma(d.m)), h("small", {}, "proyectos")), h("span", { class: "v" }, d.g ? pesos(d.g[0]) : "sin dato", h("small", {}, "gasto en 3 meses")))), { clase: "lista" });
+    h("span", { class: "v" }, recienLlega(d) ? "sin dato" : pct(asistencia(d)), h("small", {}, recienLlega(d) ? asumio(d).toLowerCase() : conJustificacion(d) ? "asistencia, con justificación" : "asistencia")), h("span", { class: "v" }, num(suma(d.m)), h("small", {}, "proyectos")), h("span", { class: "v" }, d.g ? pesos(d.g[0]) : "sin dato", h("small", {}, "gasto en 3 meses")))), { clase: "lista" });
   const ver = () => {
     const q = plano(FD.q), x = V.filter((d) => (!q || plano(d.nc + " " + d.n).includes(q)) && (!FD.pa || d.pa === FD.pa) && (!FD.r || d.r === +FD.r)).sort(ORD[FD.o][1]);
     cuenta.textContent = plural(x.length, "persona", "personas"); l.poner(x);
@@ -116,7 +116,7 @@ export async function votaciones() {
     h("section", { class: "caja", style: "padding-bottom:56px" }, h("div", { class: "enc" }, h("h2", {}, "Las que más se discutieron"), h("p", {}, "Elegimos votaciones en general de proyectos conocidos. Abre una para ver partido por partido.")), leyendaVotos(),
       alVer(h("div", { style: "margin-top:24px" }, C.destacadas.map((v) => h("div", { class: "vota" }, h("h3", {}, v.titulo), h("p", {}, `${v.que} ${fecha(v.f)}, ${v.ok ? "aprobado" : "rechazado"}.`), tramosVoto([v.si, v.no, v.ab, Object.values(v.partidos).reduce((a, x) => a + x[3], 0)], { nombre: v.titulo }),
         h("details", { class: "promesa", style: "border:0" }, h("summary", { style: "font-size:1rem;padding-block:10px;width:fit-content" }, "Ver por partido y por persona"), porPartido(v.partidos, ord), detalle(v.k))))))),
-    h("section", { class: "seccion", style: "border-top:1px solid var(--linea)" }, h("div", { class: "caja" }, h("div", { class: "enc" }, h("h2", {}, "Todas las votaciones de 2026"), h("p", {}, "Desde que asumió la Cámara actual, el 11 de marzo.")),
+    h("section", { class: "seccion", style: "border-top:1px solid var(--linea)" }, h("div", { class: "caja" }, h("div", { class: "enc" }, h("h2", {}, "Todas las votaciones"), h("p", {}, "Desde que asumió la Cámara actual, el 11 de marzo de 2026.")),
       h("div", { class: "filtros" }, campo("Palabra o número de boletín", h("input", { type: "search", placeholder: "Ej.: pesca, 18702-05", value: FV.q, oninput: (e) => { FV.q = e.target.value; ver(); } })), campo("Mostrar", h("select", { onchange: (e) => { FV.t = e.target.value; ver(); } }, [["", "Todas"], ["sinp", "Sin las del Presupuesto 2027"], ["r", "Solo rechazadas"], ["p", "Las más estrechas (5 votos o menos)"]].map(([v, t]) => h("option", { value: v, selected: FV.t === v }, t))))), cuenta, l.nodo, fuentes([CAMARA]))));
   ver();
   return { titulo: "Votaciones", nodo };
@@ -133,7 +133,7 @@ export async function proyectos() {
   const l = porPartes([], (p) => filaProyecto(p, porId), { clase: "lista-s", paso: 25 });
   const ver = () => { const q = plano(FP.q).split(/\s+/).filter(Boolean); const x = P.filter((p) => { if (FP.i && (p.i === "M" ? "M" : p.o) !== FP.i) return false; if (FP.e && p.e !== FP.e) return false; const t = plano(p.b + " " + p.n); return q.every((z) => t.includes(z)); }); cuenta.textContent = plural(x.length, "proyecto", "proyectos"); l.poner(x); };
   const sel = (k, o) => h("select", { onchange: (e) => { FP[k] = e.target.value; ver(); } }, o.map(([v, t]) => h("option", { value: v, selected: FP[k] === v }, t)));
-  const nodo = h("div", {}, subnav(NAV, "proyectos"), cab("Proyectos de ley", "Los que ingresaron desde el 11 de marzo de 2026 y los anteriores que la Cámara votó este año."),
+  const nodo = h("div", {}, subnav(NAV, "proyectos"), cab("Proyectos de ley", "Los que ingresaron desde el 11 de marzo de 2026 y los anteriores que la Cámara ha votado desde entonces."),
     h("section", { class: "caja", style: "padding-bottom:60px" }, h("div", { class: "filtros" }, campo("Palabra o boletín", h("input", { type: "search", placeholder: "Ej.: educación, agua", value: FP.q, oninput: (e) => { FP.q = e.target.value; ver(); } })),
       campo("Quién lo presentó", sel("i", [["", "Todos"], ["M", "El Gobierno"], ["C", "Diputadas y diputados"], ["S", "Senadoras y senadores"]])), campo("En qué está", sel("e", [["", "Todos"], ["aprobado", "Aprobado en la sala"], ["rechazado", "Rechazado en la sala"], ["sin_votar", "Sin votación en la sala"]]))), cuenta, l.nodo,
       h("p", { class: "nota", style: "margin-top:24px" }, "El estado corresponde a la sala de la Cámara. Para saber si ya es ley, abre el boletín en el sitio del Congreso."), fuentes([CAMARA])));

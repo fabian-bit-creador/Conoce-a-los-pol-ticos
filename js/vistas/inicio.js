@@ -1,4 +1,4 @@
-import { h, marca, alVer, num, pct, fecha, asistencia, mediana, millones, fuentes, colorPacto } from "../util.js";
+import { h, marca, alVer, num, pct, fecha, asistencia, recienLlega, mediana, millones, fuentes, colorPacto } from "../util.js";
 import { cargar } from "../datos.js";
 import { buscador } from "../buscador.js";
 import { hemiciclo, leyendaPactos, gruposAsistencia, tramosVoto, leyendaVotos } from "../graficos.js";
@@ -6,7 +6,7 @@ import { ESTADOS, iconoEstado } from "./gobierno.js";
 
 export async function inicio() {
   const [D, C, G] = await cargar("diputados", "congreso", "gobierno");
-  const V = D.filter((d) => !d.hasta), con = V.filter((d) => !d.reemplazo);
+  const V = D.filter((d) => !d.hasta), con = V.filter((d) => !recienLlega(d));
   let puntos = [];
   const hem = hemiciclo(V, { titulo: "Cámara de Diputadas y Diputados", bajo: "diputadas y diputados", onListo: (p) => { puntos = p; } });
   const asis = gruposAsistencia(con);

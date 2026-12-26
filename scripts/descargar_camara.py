@@ -3,10 +3,11 @@
 
 Uso:  python3 scripts/descargar_camara.py CARPETA_DESTINO
 
-Guarda cada respuesta XML en la carpeta de destino. Lo que ya no cambia (votos y asistencia
-de sesiones pasadas) no se vuelve a pedir; los listados, proyectos y comisiones se
-refrescan si tienen más de 12 horas. Se puede cortar y retomar. Usa pocas conexiones
-simultáneas para no recargar el servidor público.
+Guarda cada respuesta XML en la carpeta de destino. Los votos y la asistencia dejan de
+pedirse cuando se bajaron al menos 10 días después de la sesión, porque la Cámara los
+corrige en los primeros días. Lo demás se refresca si tiene más de 12 horas. Se puede
+cortar y retomar. Usa pocas conexiones simultáneas para no recargar el servidor público.
+Termina con error si algo no se pudo bajar, para no publicar datos incompletos.
 """
 import datetime, re, sys, time, urllib.request, xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -17,13 +18,15 @@ NS = {"c": "http://opendata.camara.cl/camaradiputados/v1"}
 INICIO_PERIODO = "2026-03-11"
 CONEXIONES = 8
 VIGENCIA = 12 * 3600  # segundos antes de volver a pedir lo que sí cambia
+ASENTADO = 10 * 86400  # segundos tras la sesión en que sus votos y asistencia aún pueden corregirse
 
 
 def bajar(tarea):
-    destino, ruta = tarea
+    destino, ruta, *dia = tarea  # dia: fecha de la sesión, solo en votos y asistencia
     if destino.exists() and destino.stat().st_size > 200:
-        fijo = destino.parent.name in ("votos", "asistencia")
-        if fijo or time.time() - destino.stat().st_mtime < VIGENCIA:
+        bajado = destino.stat().st_mtime
+        fijo = dia and bajado - datetime.datetime.fromisoformat(dia[0]).timestamp() > ASENTADO
+        if fijo or time.time() - bajado < VIGENCIA:
             return True
     destino.parent.mkdir(parents=True, exist_ok=True)
     for intento in range(4):
@@ -31,7 +34,9 @@ def bajar(tarea):
             with urllib.request.urlopen(f"{BASE}/{ruta}", timeout=90) as r:
                 cuerpo = r.read()
             ET.fromstring(cuerpo)  # descarta respuestas cortadas
-            destino.write_bytes(cuerpo)
+            parcial = destino.with_suffix(".parcial")
+            parcial.write_bytes(cuerpo)
+            parcial.replace(destino)
             return True
         except Exception as e:
             error = e
@@ -69,10 +74,14 @@ def main():
             sys.exit("No se pudieron bajar los listados base")
         tareas, boletines = [], set()
         for a in annos:
-            for i, _ in ids(out / f"sesiones{a}.xml", "Sesion", "FechaInicio"):
-                tareas.append((out / "asistencia" / f"{i}.xml", f"WSSala.asmx/retornarSesionAsistencia?prmSesionId={i}"))
+            for i, n in ids(out / f"sesiones{a}.xml", "Sesion", "FechaInicio"):
+                dia = n.findtext("c:FechaInicio", "", NS)[:10]
+                if dia > datetime.date.today().isoformat():
+                    continue  # sesión citada que aún no ocurre
+                tareas.append((out / "asistencia" / f"{i}.xml", f"WSSala.asmx/retornarSesionAsistencia?prmSesionId={i}", dia))
             for i, n in ids(out / f"votaciones{a}.xml", "Votacion", "Fecha"):
-                tareas.append((out / "votos" / f"{i}.xml", f"WSLegislativo.asmx/retornarVotacionDetalle?prmVotacionId={i}"))
+                tareas.append((out / "votos" / f"{i}.xml", f"WSLegislativo.asmx/retornarVotacionDetalle?prmVotacionId={i}",
+                               n.findtext("c:Fecha", "", NS)[:10]))
                 # proyectos de años anteriores que se votaron en este período
                 boletines.update(re.findall(r"\d+-\d+", n.findtext("c:Descripcion", "", NS))
                                  if n.findtext("c:Tipo", "", NS) == "Proyecto de Ley" else [])
@@ -85,12 +94,16 @@ def main():
             i = n.findtext("c:Id", "", NS)
             tareas.append((out / "comisiones" / f"{i}.xml", f"WSComision.asmx/retornarComision?prmComisionId={i}"))
         print(len(tareas), "archivos de detalle", flush=True)
-        ok = 0
-        for n, r in enumerate(ex.map(bajar, tareas), 1):
-            ok += r
+        fallidas = []
+        for n, (t, r) in enumerate(zip(tareas, ex.map(bajar, tareas)), 1):
+            if not r:
+                fallidas.append(t)
             if n % 200 == 0:
                 print(n, "listos", flush=True)
-    print(f"Terminado: {ok}/{len(tareas)}")
+    fallidas = [t for t in fallidas if not bajar(t)]  # segunda oportunidad, de a una
+    print(f"Terminado: {len(tareas) - len(fallidas)}/{len(tareas)}")
+    if fallidas:
+        sys.exit("Faltan archivos: " + ", ".join(str(t[1]) for t in fallidas[:10]))
 
 
 if __name__ == "__main__":

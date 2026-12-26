@@ -55,8 +55,11 @@ export const ordenPacto = Object.keys(PACTOS);
 export const clasePacto = (pa) => (PACTOS[pa] ? PACTOS[pa][0] : "otro");
 export const colorPacto = (pa) => `var(--${clasePacto(pa)})`;
 
-export const asistencia = (d) => (100 * d.a[0]) / (d.a[0] + d.a[1] + d.a[2]);
+export const asistencia = (d) => (d.a[0] + d.a[1] + d.a[2] ? (100 * d.a[0]) / (d.a[0] + d.a[1] + d.a[2]) : null);
 /** Falta mucho, pero casi siempre con justificación: sus cifras no sirven para juzgar su trabajo. */
+/** Reemplazó a alguien y aún lleva muy pocas sesiones para comparar su asistencia. */
+export const recienLlega = (d) => d.reemplazo && d.a[0] + d.a[1] + d.a[2] < 20;
+export const asumio = (d) => (d.asumio ? `Asumió en ${mes(d.asumio)}` : "Recién asumió");
 export const conJustificacion = (d) => d.a[0] + d.a[1] + d.a[2] >= 20 && asistencia(d) < 80 && d.a[1] / (d.a[1] + d.a[2]) > 0.8;
 export const participa = (d) => (100 * (d.vt[1] + d.vt[2] + d.vt[3])) / d.vt[0];
 

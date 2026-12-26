@@ -1,4 +1,4 @@
-import { h, marca, alVer, num, pct, pesos, fecha, plano, militancia, nomPartido, asistencia, conJustificacion, participa, mediana, plural, enlace, fuentes, colorPacto, listar } from "../util.js";
+import { h, marca, alVer, num, pct, pesos, fecha, plano, militancia, nomPartido, asistencia, conJustificacion, recienLlega, participa, mediana, plural, enlace, fuentes, colorPacto, listar } from "../util.js";
 import { cargar } from "../datos.js";
 import { metrica, barra, barras, tramosVoto, mapaVotos, leyendaPactos, comoVoto } from "../graficos.js";
 import { porPartes, filaProyecto, urlVotacion, tramite } from "./congreso.js";
@@ -10,7 +10,7 @@ export async function diputado(id) {
   const [D, C, K, P, R, L] = await cargar("diputados", "comunas", "comisiones", "proyectos", "regiones", "congreso");
   const d = D.find((x) => x.id === +id);
   if (!d) return null;
-  const V = D.filter((x) => !x.hasta && !x.reemplazo), com = C.filter((c) => c.d === d.d), reg = R.find((r) => r.id === d.r);
+  const V = D.filter((x) => !x.hasta && !recienLlega(x)), com = C.filter((c) => c.d === d.d), reg = R.find((r) => r.id === d.r);
   const pocos = d.a[0] + d.a[1] + d.a[2] < 20, ses = d.a[0] + d.a[1] + d.a[2], mios = P.filter((p) => p.f >= "2026-03-11" && p.au.includes(d.id));
   const muchasJust = conJustificacion(d);
   const conG = D.filter((x) => x.g), gm = [0, 1, 2, 3, 4, 5].map((i) => conG.reduce((a, x) => a + x.g[i], 0) / conG.length);

@@ -1,11 +1,11 @@
-import { h, marca, alVer, num, pct, pesos, millones, plano, fecha, militancia, plural, enlace, fuentes, mediana, asistencia, conJustificacion } from "../util.js";
+import { h, marca, alVer, num, pct, pesos, millones, plano, fecha, militancia, plural, enlace, fuentes, mediana, asistencia, conJustificacion, recienLlega, asumio } from "../util.js";
 import { cargar } from "../datos.js";
 import { buscador } from "../buscador.js";
 import { metrica, barra, barras, columnas } from "../graficos.js";
 import { casosDe } from "./gastos.js";
 
 const boleta = (href, n, sub, dato, i = 0) => h("li", { style: { "--i": i % 9 } }, h(href ? "a" : "div", { class: "boleta", href }, marca(), h("span", {}, h("strong", {}, n), sub && h("small", {}, sub)), dato && h("span", { class: "dato" }, dato)));
-const dDato = (d) => (d.reemplazo ? "Asumió en diciembre" : [h("b", {}, pct(asistencia(d))), conJustificacion(d) ? " de asistencia, con faltas justificadas" : " de asistencia"]);
+const dDato = (d) => (recienLlega(d) ? asumio(d) : [h("b", {}, pct(asistencia(d))), conJustificacion(d) ? " de asistencia, con faltas justificadas" : " de asistencia"]);
 
 export async function inicio() {
   const [R, C] = await cargar("regiones", "comunas");

@@ -5,7 +5,7 @@ Uso:  python3 scripts/procesar.py CARPETA_CAMARA
 
 Requiere numpy (solo para el mapa de votaciones).
 """
-import csv, html, json, re, sys, unicodedata
+import csv, datetime, html, json, re, sys, unicodedata
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -19,6 +19,7 @@ if len(sys.argv) != 2 or sys.argv[1].startswith("-"):
 CAM = Path(sys.argv[1])
 NS = {"c": "http://opendata.camara.cl/camaradiputados/v1"}
 INICIO = "2026-03-11"
+HOY = datetime.date.today().isoformat()
 
 PARTIDO_CAMARA = {"PREP": "REP", "IND": "IND", "PCCH": "PCR", "PAH": "AH"}  # siglas de la Cámara -> siglas del sitio
 MINUSCULAS = {"de", "del", "la", "las", "los", "y", "e", "o", "u", "von", "van", "da", "al", "en", "el"}
@@ -51,6 +52,11 @@ def val(n, ruta):
 
 def leer(ruta):
     return ET.parse(CAM / ruta).getroot()
+
+
+def leer_annos(prefijo, nodo):
+    """Junta los listados anuales (votaciones2026.xml, votaciones2027.xml...)."""
+    return [n for f in sorted(CAM.glob(f"{prefijo}20??.xml")) for n in ET.parse(f).getroot().findall(f"c:{nodo}", NS)]
 
 
 def planilla(nombre):
@@ -110,10 +116,16 @@ for e in eleccion:
     m.update(nombre=e["nombre"], pacto=e["pacto"], cupo=e["cupo"] or e["partido"], voto=(numero(e["votos"]), numero(e["porcentaje"])))
 for d in dip.values():
     if "voto" not in d:  # reemplazantes: no fueron electos en 2025
-        d.update(pacto="Chile Grande y Unido", cupo=partido_en(d, "2026-12-31"), voto=(None, None), reemplazo=True)
+        # el partido de quien deja el cargo nombra a quien lo reemplaza, así que hereda su pacto
+        p = partido_en(d, HOY)
+        salen = [x for x in dip.values() if x["hasta"] and x["distrito"] == d["distrito"] and x.get("pacto")]
+        mismos = [x for x in salen if p in (partido_en(x, x["hasta"]), x["cupo"])] or salen
+        if len({x["pacto"] for x in mismos}) != 1:
+            sys.exit(f"No se puede deducir el pacto de {d['nombre']} (distrito {d['distrito']}): revisar a mano")
+        d.update(pacto=mismos[0]["pacto"], cupo=p if p != "IND" else mismos[0]["cupo"], voto=(None, None), reemplazo=True)
 
 # ------------------------------------------------------------------ asistencia
-ses = [s for s in leer("sesiones2026.xml").findall("c:Sesion", NS) if txt(s, "FechaInicio")[:10] >= INICIO]
+ses = [s for s in leer_annos("sesiones", "Sesion") if txt(s, "FechaInicio")[:10] >= INICIO]
 fecha_ses = {txt(s, "Id"): txt(s, "FechaInicio") for s in ses}
 asis = defaultdict(Counter)
 motivos = Counter()
@@ -152,7 +164,7 @@ for f in sorted((CAM / "proyectos").glob("*.xml")):
                    origen="Cámara" if val(r, "CamaraOrigen") == "1" else "Senado", vs=sorted(vs, key=lambda v: (v["fecha"], v["id"])),
                    au=[int(txt(a, "Diputado/Id")) for a in r.findall("c:Autores/c:ParlamentarioAutor", NS) if txt(a, "Diputado/Id")])
 
-listado = sorted((v for v in leer("votaciones2026.xml").findall("c:Votacion", NS) if txt(v, "Fecha")[:10] >= INICIO), key=lambda v: (txt(v, "Fecha"), int(txt(v, "Id"))))
+listado = sorted((v for v in leer_annos("votaciones", "Votacion") if txt(v, "Fecha")[:10] >= INICIO), key=lambda v: (txt(v, "Fecha"), int(txt(v, "Id"))))
 votos = []           # ficha de cada votación
 orden = sorted(dip, key=int)
 M = np.full((len(listado), len(orden)), -9, dtype=np.int8)  # -9: no estaba en el cargo
@@ -181,7 +193,7 @@ dividida = np.minimum(si, no) >= 0.10 * np.maximum(si + no, 1)
 
 part_fecha = [[partido_en(dip[d], f) for d in orden] for f in fechas]
 grupo = [[(dip[d]["cupo"] if p == "IND" else p) for d, p in zip(orden, fila)] for fila in part_fecha]  # independientes: partido de su cupo
-partidos_hoy = Counter(partido_en(d, "2026-12-31") for d in dip.values() if not d["hasta"])
+partidos_hoy = Counter(partido_en(d, HOY) for d in dip.values() if not d["hasta"])
 grandes = [p for p, n in partidos_hoy.most_common() if p != "IND" and n >= 2]
 
 
@@ -223,10 +235,10 @@ media = np.where(voto_ok, X, 0).sum(0) / np.maximum(voto_ok.sum(0), 1)
 X = np.where(voto_ok, X - media, 0)  # donde no voto_ok no se supone nada: queda en el promedio
 U, S, _ = np.linalg.svd(X, full_matrices=False)
 xy = U[:, :2] * S[:2] / voto_ok.mean(1, keepdims=True)  # compensa las votaciones en que no participó
-rep = [k for k, d in enumerate(act) if partido_en(dip[d], "2026-12-31") == "REP"]
+rep = [k for k, d in enumerate(act) if partido_en(dip[d], HOY) == "REP"]
 if xy[rep, 0].mean() < 0:
     xy[:, 0] *= -1
-pdg = [k for k, d in enumerate(act) if partido_en(dip[d], "2026-12-31") == "PDG"]
+pdg = [k for k, d in enumerate(act) if partido_en(dip[d], HOY) == "PDG"]
 if xy[pdg, 1].mean() < 0:
     xy[:, 1] *= -1
 xy /= np.abs(xy).max(0)
@@ -281,8 +293,8 @@ for d in orden:
     camb = [q for k, q in enumerate(camb) if k == 0 or q[1] != camb[k - 1][1]]
     sal.append(dict(
         id=x["id"], n=NOMBRE.get(x["id"], x["nombre"]), nc=x["completo"], d=x["distrito"], r=region_distrito[x["distrito"]],
-        p=partido_en(x, "2026-12-31") if not x["hasta"] else partido_en(x, x["hasta"]), c=x["cupo"], pa=x["pacto"], hasta=x["hasta"],
-        reemplazo=x.get("reemplazo", False), v=x["voto"][0], vp=x["voto"][1], cambios=camb if len(camb) > 1 else None,
+        p=partido_en(x, HOY) if not x["hasta"] else partido_en(x, x["hasta"]), c=x["cupo"], pa=x["pacto"], hasta=x["hasta"],
+        reemplazo=x.get("reemplazo", False), asumio=next((f for f, z in zip(fechas, M[:, c]) if z != -9), None) if x.get("reemplazo") else None, v=x["voto"][0], vp=x["voto"][1], cambios=camb if len(camb) > 1 else None,
         a=[a["pres"], a["just"], a["injust"]],
         vt=[tot, int((M[:, c] == 1).sum()), int((M[:, c] == 0).sum()), int((M[:, c] == 2).sum()), disp, int((M[:, c] == 4).sum())],
         leal=leal[d], rep=conrep[d], xy=mapa.get(d),
@@ -325,7 +337,7 @@ destacadas = []
 for v in json.loads((FUENTE / "votaciones_destacadas.json").read_text(encoding="utf-8")):
     k = next(i for i, w in enumerate(votos) if w["id"] == v["id"])
     w = votos[k]
-    pp = {p: [int(((M[k] == z) & (mil[k] == p)).sum()) for z in (1, 0, 2)] + [int(((M[k] >= 3) & (mil[k] == p)).sum())] for p in set(mil[k])}
+    pp = {p: [int(((M[k] == z) & (mil[k] == p)).sum()) for z in (1, 0, 2)] + [int(((M[k] >= 3) & (mil[k] == p)).sum())] for p in sorted(set(mil[k]))}
     destacadas.append({**v, "k": k, "f": w["f"], "ok": w["ok"], "si": w["si"], "no": w["no"], "ab": w["ab"], "b": w["b"], "partidos": pp})
 
 meses = Counter(f[:7] for f in fechas)
@@ -359,7 +371,7 @@ guardar("regiones.json", [dict(id=int(g["region_id"]), n=g["region"], largo=g["n
                                cores=cores[int(g["region_id"])]) for g in planilla("gobernadores.csv")])
 
 # ------------------------------------------------------------------ controles
-assert len(vig) == 155, len(vig)
+assert 150 <= len(vig) <= 155, len(vig)  # puede haber cupos vacantes por unos días
 assert len(sen) == 50 and len(comunas_csv) == 345 and sum(map(len, cores.values())) == 302
 print("Divididas:", int(dividida.sum()), "| varianza del mapa:", varianza, "| cohesión:", coh)
 print("Partidos hoy:", dict(partidos_hoy))

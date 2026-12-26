@@ -16,7 +16,7 @@ Después abre <http://localhost:8000>. No funciona si abres `index.html` con dob
 
 | Sección | Contenido |
 | --- | --- |
-| Congreso | 155 diputadas y diputados con ficha completa, 50 senadoras y senadores con datos básicos, 1.715 votaciones, 961 proyectos, comisiones y comparador |
+| Congreso | 155 diputadas y diputados con ficha completa, 50 senadoras y senadores con datos básicos, todas las votaciones y proyectos desde marzo de 2026, comisiones y comparador |
 | Gobierno | Presidencia, ministerios y seguimiento de 15 compromisos |
 | Regiones y comunas | 16 regiones y 345 comunas: alcaldía, concejo, CORE, gobernación, parlamentarios y finanzas municipales |
 | Partidos | Pactos, coincidencia entre partidos y unidad al votar |
@@ -32,6 +32,16 @@ Los datos de la Cámara se bajan de <https://opendata.camara.cl>. Se necesita Py
 python3 scripts/descargar_camara.py /tmp/camara
 python3 scripts/procesar.py /tmp/camara
 ```
+
+### Actualización automática
+
+`.github/workflows/actualizar-datos.yml` hace lo mismo todos los jueves y domingos en GitHub Actions. Baja los datos, los procesa y `scripts/verificar.py` los compara con los publicados. Si se perdió algo o los votos no suman, no publica y abre un aviso en la pestaña Issues; el sitio sigue mostrando los últimos datos correctos. Si todo cuadra, guarda los cambios en `main`.
+
+También se puede iniciar a mano: pestaña Actions, «Actualizar datos», «Run workflow».
+
+Solo cubre asistencia, votaciones, proyectos, comisiones y composición de la Cámara. Lo demás se sigue actualizando a mano.
+
+### Origen de cada archivo
 
 El segundo comando también lee las planillas de `datos/fuente/` (alcaldías, concejos, consejos regionales, gastos, resultados electorales) y vuelve a escribir los archivos de `datos/`.
 

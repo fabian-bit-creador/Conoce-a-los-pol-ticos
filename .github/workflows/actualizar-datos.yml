@@ -1,0 +1,78 @@
+# Baja los datos abiertos de la Cámara, los revisa y, si todo cuadra, los publica.
+# Corre solo los jueves y domingos. También se puede iniciar a mano desde la pestaña Actions.
+# Cuando cambian los scripts, corre como prueba: revisa todo, pero no publica.
+name: Actualizar datos
+
+on:
+  schedule:
+    - cron: "23 10 * * 0,4" # 07:23 en Chile en verano, 06:23 en invierno
+  workflow_dispatch:
+  push:
+    paths: ["scripts/**", "datos/fuente/**", ".github/workflows/actualizar-datos.yml"]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: actualizar-datos-${{ github.ref }}
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: America/Santiago
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Recuperar lo ya descargado
+        uses: actions/cache@v4
+        with:
+          path: camara
+          key: camara-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: camara-
+
+      - name: Instalar numpy
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          "$RUNNER_TEMP/py/bin/pip" install --quiet numpy
+
+      - name: Bajar datos de la Cámara
+        run: python3 scripts/descargar_camara.py camara
+
+      - name: Procesar
+        run: |
+          "$RUNNER_TEMP/py/bin/python" scripts/procesar.py camara
+
+      - name: Revisar antes de publicar
+        run: |
+          set -o pipefail
+          python3 scripts/verificar.py | tee "$RUNNER_TEMP/resumen.txt" "$GITHUB_STEP_SUMMARY"
+
+      - name: Publicar
+        if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git add datos/*.json
+          if git diff --cached --quiet; then
+            echo "No hay datos nuevos"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -F "$RUNNER_TEMP/resumen.txt"
+          git pull --rebase --quiet origin main
+          git push origin HEAD:main
+
+      - name: Avisar si falló
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DETALLE: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          titulo="La actualización automática de datos falló"
+          abiertos=$(gh issue list --state open --search "$titulo in:title" --json number --jq length)
+          if [ "$abiertos" = "0" ]; then
+            gh issue create --title "$titulo" --body "El sitio sigue mostrando los últimos datos correctos. Detalle: $DETALLE"
+          fi

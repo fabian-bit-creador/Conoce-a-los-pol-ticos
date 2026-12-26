@@ -1,0 +1,303 @@
+region_id,region,circunscripcion_provincial,nombre,partido,cupo,desde
+13,Metropolitana,Santiago I (Norponiente),Beatriz Albornoz Soto,PC,,2022
+13,Metropolitana,Santiago I (Norponiente),Nebbia Otárola Leon,RN,,2025
+13,Metropolitana,Santiago I (Norponiente),Gabriela Gallardo Fuentes,REP,,2025
+13,Metropolitana,Santiago II (Centro),María Eugenia Puelma Alfaro,PC,,2022
+13,Metropolitana,Santiago II (Centro),Felipe Obal Durán,RN,,2025
+13,Metropolitana,Santiago II (Centro),Sonja del Río Becker,REP,,2025
+13,Metropolitana,Santiago II (Centro),Dióscoro Rojas Campos,PS,,2018
+13,Metropolitana,Santiago III (Poniente),Leslie Venegas Venegas,FA,,2025
+13,Metropolitana,Santiago III (Poniente),Nicolás Jara Lira,FA,,2025
+13,Metropolitana,Santiago III (Poniente),Alfredo Vergara Catalán,REP,,2025
+13,Metropolitana,Santiago IV (Nororiente),Ignacio Dulger,REP,,2025
+13,Metropolitana,Santiago IV (Nororiente),Álvaro Bellolio Avaria,UDI,,2025
+13,Metropolitana,Santiago IV (Nororiente),Ximena Peralta Fierro,FA,,2025
+13,Metropolitana,Santiago IV (Nororiente),Karin Luck Urban,RN,,2025
+13,Metropolitana,Santiago V (Suroriente),Rodrigo Donoso Baeza,REP,,2025
+13,Metropolitana,Santiago V (Suroriente),Danae Prado Carmona,PC,,2022
+13,Metropolitana,Santiago V (Suroriente),Sergio Morales Méndez,IND,REP,2025
+13,Metropolitana,Santiago V (Suroriente),Marcelo Zunino Poblete,RN,,2018
+13,Metropolitana,Santiago VI (Sur),Claudina Núñez Jiménez,PC,,2022
+13,Metropolitana,Santiago VI (Sur),María Ponti Rissetti,RN,,2022
+13,Metropolitana,Santiago VI (Sur),Felipe Serey Guerra,REP,,2025
+13,Metropolitana,Santiago VI (Sur),Carolina Oteiza Fuenzalida,PS,,2022
+13,Metropolitana,Cordillera,José Soto Madrid,RN,,2025
+13,Metropolitana,Cordillera,Valeria Ortega Contreras,IND,PC,2022
+13,Metropolitana,Cordillera,Edith Aedo Meza,REP,,2025
+13,Metropolitana,Maipo,Víctor Valdés Landeros,REP,,2025
+13,Metropolitana,Maipo,Nicole Aguilera Ramírez,UDI,,2025
+13,Metropolitana,Maipo,Sadi Melo Moya,PS,,2025
+13,Metropolitana,Chacabuco,Pedro Herreros Bajares,UDI,,2025
+13,Metropolitana,Chacabuco,Carlos Telleria Gútierrez,REP,,2025
+13,Metropolitana,Melipilla,Cristina Soto Messina,PPD,,2022
+13,Metropolitana,Melipilla,Javier Ramíerez González,UDI,,2025
+13,Metropolitana,Talagante,Maricel Donoso Doria,PS,,2025
+13,Metropolitana,Talagante,Javier González Kazazian,REP,,2025
+2,Antofagasta,Antofagasta,Alejandro Cifuentes Mancilla,REP,,2025
+2,Antofagasta,Antofagasta,Duzanka Flores Rojas,PSC,,2025
+2,Antofagasta,Antofagasta,Andrea Merino Díaz,PS,,2025
+2,Antofagasta,Antofagasta,Paula Celis Sierralta,PDG,,2022
+2,Antofagasta,Antofagasta,Gonzalo Santolaya Goicovic,UDI,,2025
+2,Antofagasta,Antofagasta,Paula Orellana Uribe,FA,,2022
+2,Antofagasta,Antofagasta,Yasna Meneses González,REP,,2025
+2,Antofagasta,Antofagasta,Víctor Guzmán Rojas,PC,,2022
+2,Antofagasta,El Loa,Sandra Berna Martínez,DC,,2018
+2,Antofagasta,El Loa,Emilio Mavrakis Assad,REP,,2025
+2,Antofagasta,El Loa,Jorge Berna Mendoza,PDG,,2025
+2,Antofagasta,El Loa,Dinka López Durán,FRVS,,2025
+2,Antofagasta,El Loa,Luis Payero Cruz,PS,,2025
+2,Antofagasta,Tocopilla,Humberto Fuentes Lagos,IND,FRVS,2025
+2,Antofagasta,Tocopilla,Gustavo Carrasco Ortiz,PPD,,2022
+2,Antofagasta,Tocopilla,Patricio Tapia Julio,DC,,2025
+15,Arica y Parinacota,Arica,Romina Cifuentes Gutiérrez,REP,,2025
+15,Arica y Parinacota,Arica,Christian Villanueva Rosales,IND,PSC,2025
+15,Arica y Parinacota,Arica,Carlos Ojeda Murillo,PH,,2025
+15,Arica y Parinacota,Arica,Marcelo González Olivares,DC,,2018
+15,Arica y Parinacota,Arica,Denisse Morales Flores,IND,PS,2022
+15,Arica y Parinacota,Arica,María Victoriano Cautivo,PC,,2025
+15,Arica y Parinacota,Arica,Lin-Kiu Ly Fumey,PNL,,2025
+15,Arica y Parinacota,Arica,Oscar Pantoja Rivera,PL,,2022
+15,Arica y Parinacota,Arica,Sofía Clavijo Medalla,RN,,2022
+15,Arica y Parinacota,Arica,Nino Estay Espinoza,DEM,,2025
+15,Arica y Parinacota,Arica,Ignacio Gómez Gutiérrez,REP,,2025
+15,Arica y Parinacota,Parinacota,Lorena Ventura Vásquez,RN,,2022
+15,Arica y Parinacota,Parinacota,Hermes Gómez Gallardo,IND,UDI,2025
+15,Arica y Parinacota,Parinacota,Daniel Linares Zegarra,IND,DEM,2025
+3,Atacama,Copiapó,Patricio Alfaro Morales,FRVS,,2018
+3,Atacama,Copiapó,Francisco Cortéz Pallauta,FRVS,,2025
+3,Atacama,Copiapó,Felipe Fuentes Zumaran,IND,PC,2025
+3,Atacama,Copiapó,Fernando Ghiglino Pizarro,RN,,2025
+3,Atacama,Copiapó,Emilio Bianchi Cañas,IND,RN,2025
+3,Atacama,Copiapó,Hugo Bugueño Rojas,IND,PPD,2025
+3,Atacama,Copiapó,Yerko Ravlic Elal,FA,,2025
+3,Atacama,Copiapó,Miguel San Martín Salgado,REP,,2025
+3,Atacama,Huasco,Juan Santana Álvarez,PS,,2018
+3,Atacama,Huasco,Igor Verdugo Herrera,PS,,2022
+3,Atacama,Huasco,Jorge Torres Torres,IND,RN,2025
+3,Atacama,Huasco,Fabiola Pérez Tapia,FRVS,,2018
+3,Atacama,Chañaral,Manuel Reyes Cuello,PC,,2025
+3,Atacama,Chañaral,Freddy Rubina Aracena,IND,RN,2025
+11,Aysén,Coyhaique,Omar Muñoz Sierra,UDI,,2022
+11,Aysén,Coyhaique,Pablo Guglielmi Asenjo,RN,,2025
+11,Aysén,Coyhaique,Gustavo Villarroel Pinilla,PR,,2025
+11,Aysén,Coyhaique,Benjamín Infante Rodríguez-Peña,PC,,2025
+11,Aysén,Coyhaique,Rocco Antonio Martiniello Ávila,DC,,2018
+11,Aysén,Coyhaique,Marisol Martínez Sánchez,PS,,2022
+11,Aysén,Aysén,Julio Rossel González,PS,,2025
+11,Aysén,Aysén,Rosa González Bórquez,DC,,2025
+11,Aysén,Aysén,Ximena Novoa Pérez,RN,,2025
+11,Aysén,Aysén,Eligio Montecinos Araya,UDI,,2025
+11,Aysén,General Carrera,Paulina Hernández Sánchez,DC,,2022
+11,Aysén,General Carrera,Arcadio Soto Serón,UDI,,2025
+11,Aysén,Capitán Prat,Ana María Mora Araneda,RN,,2025
+11,Aysén,Capitán Prat,Rodrigo Rivera Tejeda,IND,UDI,2025
+4,Coquimbo,Elqui,Valeria Chacana Alarcón,PC,,2025
+4,Coquimbo,Elqui,Paola Cortés Vega,UDI,,2018
+4,Coquimbo,Elqui,Lombardo Toloza Escorza,DC,,2018
+4,Coquimbo,Elqui,Francisco Corral Macías,REP,,2025
+4,Coquimbo,Elqui,María Concha Wagenknecht,RN,,2014
+4,Coquimbo,Elqui,Belen Auger Julien,REP,,2025
+4,Coquimbo,Elqui,Pedro Valencia Cortés,PS,,2022
+4,Coquimbo,Elqui,Ximena Ampuero García,FA,,2018
+4,Coquimbo,Limarí,Max Aguirre Rojas,RN,,2025
+4,Coquimbo,Limarí,Carlos Romo García,PS,,2025
+4,Coquimbo,Limarí,Bernardo Chávez Araya,REP,,2025
+4,Coquimbo,Limarí,Tatiana Cortés Segovia,PC,,2022
+4,Coquimbo,Choapa,Eduardo Ibacache Olivares,DC,,2022
+4,Coquimbo,Choapa,Juan Hisi Espinoza,IND,DC,2025
+4,Coquimbo,Choapa,Angel González Aguilera,IND,RN,2022
+4,Coquimbo,Choapa,Juan Barraza Astorga,PPD,,2022
+9,La Araucanía,Cautín I,Sara Suazo Suazo,RN,,2025
+9,La Araucanía,Cautín I,Víctor Yáñez Arancibia,REP,,2025
+9,La Araucanía,Cautín I,Patricia Paillao Millán,FA,,2025
+9,La Araucanía,Cautín I,Miguel Ángel Contreras Maldonado,IND,,2018
+9,La Araucanía,Cautín I,Ana María Soto Cea,PPD,,2018
+9,La Araucanía,Cautín I,Hans Van der Molen Mora,RN,,2025
+9,La Araucanía,Cautín I,Roberto Paredes Sandoval,DC,,2025
+9,La Araucanía,Cautín II,Eduardo Hernández Schmidt,RN,,2018
+9,La Araucanía,Cautín II,Gilda Mendoza Vásquez,RN,,2018
+9,La Araucanía,Cautín II,Mauricio Devaud Morales,IND,PPD,2025
+9,La Araucanía,Cautín II,Rodrigo Pacheco Aguilera,UDI,,2025
+9,La Araucanía,Cautín II,José Lizama Díaz,UDI,,2025
+9,La Araucanía,Cautín II,Marisol Wickel Navarrete,REP,,2025
+9,La Araucanía,Cautín II,Julio Marileo Calfuqueo,IND,FA,2025
+9,La Araucanía,Cautín II,Cristián Herrera González,DEM,,2025
+9,La Araucanía,Malleco,Mónica Rodríguez Rodríguez,DC,,2018
+9,La Araucanía,Malleco,María Elizabeth Gutiérrez Saavedra,RN,,2022
+9,La Araucanía,Malleco,Hugo Monsalves Castillo,IND,EVOP,2022
+9,La Araucanía,Malleco,Essio Guidotti Vallejos,PPD,,2022
+9,La Araucanía,Malleco,Nicolás Donze Cabezas,REP,,2025
+10,Los Lagos,Osorno,Carlos Schwalm Urzúa,IND,UDI,2025
+10,Los Lagos,Osorno,Augusto Eguiluz Loyola,REP,,2025
+10,Los Lagos,Osorno,Eduardo Parada Silva,REP,,2025
+10,Los Lagos,Osorno,Francisco Reyes Castro,PS,,2018
+10,Los Lagos,Osorno,Bernardo Barría Angulo,DC,,2025
+10,Los Lagos,Osorno,Alexis Casanova Cárdenas,RN,,2018
+10,Los Lagos,Llanquihue,Rodrigo Arismendi Valenzuela,IND,UDI,2025
+10,Los Lagos,Llanquihue,Tito Gómez Márquez,RN,,2025
+10,Los Lagos,Llanquihue,César Negrón Barría,RN,,2022
+10,Los Lagos,Llanquihue,Luis Hernández Soto,REP,,2025
+10,Los Lagos,Llanquihue,Yasna Vásquez Vidal,REP,,2025
+10,Los Lagos,Llanquihue,Patricia Gallardo Breuel,DC,,2025
+10,Los Lagos,Llanquihue,Luis Becerra Vargas,IND,PS,2025
+10,Los Lagos,Llanquihue,Marión Fernández Loncon,FA,,2025
+10,Los Lagos,Chiloé,Freddy Gallardo Pacheco,IND,UDI,2025
+10,Los Lagos,Chiloé,Francisco Cárcamo Hernández,RN,,2022
+10,Los Lagos,Chiloé,Javier Cabello Stom,IND,PS,2025
+10,Los Lagos,Chiloé,Nelson Águila Serpa,DC,,2018
+10,Los Lagos,Palena,Félix Vargas Cotiart,RN,,2025
+10,Los Lagos,Palena,Catalina Saavedra Gómez,FA,,2025
+14,Los Ríos,Valdivia,Ítalo Martínez Carvallo,PS,,2022
+14,Los Ríos,Valdivia,Juan Carlos Farías,IND,UDI,2018
+14,Los Ríos,Valdivia,Juan Taladriz Eguiluz,EVOP,,2022
+14,Los Ríos,Valdivia,Héctor Pacheco Rivera,DC,,2018
+14,Los Ríos,Valdivia,Ariel Muñoz Morales,RN,,2018
+14,Los Ríos,Valdivia,Sergio Valenzuela Irigoyen,REP,,2025
+14,Los Ríos,Valdivia,Felipe López Palma,PS,,2025
+14,Los Ríos,Valdivia,Camila Mattar Hazbun,FA,,2025
+14,Los Ríos,Valdivia,Mario Schmeisser Muñoz,RN,,2025
+14,Los Ríos,Ranco,Catalina Hott Solís,PPD,,2018
+14,Los Ríos,Ranco,Sarita Jaramillo Arismendi,PPD,,2022
+14,Los Ríos,Ranco,Sebastián Gómez Pérez,PPD,,2025
+14,Los Ríos,Ranco,Marisol Bahamondez Millar,UDI,,2025
+14,Los Ríos,Ranco,Ane Contreras Álvarez,REP,,2025
+12,Magallanes,Magallanes,Rodolfo Arecheta Baleta,EVOP,,2025
+12,Magallanes,Magallanes,Nano Soto Muñoz,RN,,2025
+12,Magallanes,Magallanes,Robert Weissohm Heck,REP,,2025
+12,Magallanes,Magallanes,Juan Morano Cornejo,DC,,2025
+12,Magallanes,Magallanes,Arturo Díaz Valderrama,FA,,2025
+12,Magallanes,Magallanes,Antonio Bradasic Sillard,PS,,2018
+12,Magallanes,Magallanes,Roxana Gallardo Concha,IND,UDI,2018
+12,Magallanes,Última Esperanza,Ximena Montaña Velásquez,IND,FA,2022
+12,Magallanes,Última Esperanza,Max Salas Illanes,IND,RN,2025
+12,Magallanes,Última Esperanza,Patricio Gamin Bustamante,DC,,2022
+12,Magallanes,Tierra del Fuego,Rodolfo Cárdenas Alvarado,PR,,2022
+12,Magallanes,Tierra del Fuego,Andrés López España,PPD,,2022
+12,Magallanes,Antártica Chilena,José Paredes Soto,RN,,2025
+12,Magallanes,Antártica Chilena,Víctor Pérez Santana,IND,DC,2022
+6,O'Higgins,Cachapoal I,Carlos Schmincke Martínez,REP,,2025
+6,O'Higgins,Cachapoal I,Germán Arenas Sáez,FA,,2018
+6,O'Higgins,Cachapoal I,Juan Carlos Mackay Jarpa,REP,,2025
+6,O'Higgins,Cachapoal I,Mauricio Valderrama Álvarez,PS,,2022
+6,O'Higgins,Cachapoal I,Pedro Hernández Garrido,UDI,,2022
+6,O'Higgins,Cachapoal II,Álex Ramírez Ortíz,PPD,,2022
+6,O'Higgins,Cachapoal II,Deysi Navarro Padilla,IND,UDI,2025
+6,O'Higgins,Cachapoal II,Jacqueline Jorquera Reinoso,PS,,2018
+6,O'Higgins,Cachapoal II,Lucía Muñoz Sandoval,RN,,2025
+6,O'Higgins,Cachapoal II,Manuel Morales Burgos,REP,,2025
+6,O'Higgins,Cachapoal II,Miguel Ángel Riveros Landaeta,DC,,2025
+6,O'Higgins,Cachapoal II,Pedro Bustamante Donoso,REP,,2025
+6,O'Higgins,Cachapoal II,Rosa Zacconi Quiroz,DEM,,2025
+6,O'Higgins,Colchagua,Alejandro Díaz Correa,IND,FRVS,2025
+6,O'Higgins,Colchagua,Edgardo Vargas Bolbarán,REP,,2025
+6,O'Higgins,Colchagua,Gerardo Contreras Jorquera,RN,,2018
+6,O'Higgins,Colchagua,María Margarita Henríquez González,PS,,2025
+6,O'Higgins,Colchagua,Sebastián Rocha Medina,UDI,,2025
+6,O'Higgins,Cardenal Caro,Jorge Vargas González,UDI,,2018
+6,O'Higgins,Cardenal Caro,José Ignacio González Pino,UDI,,2025
+1,Tarapacá,Iquique,Sergio Assarella Alvarado,PR,,2022
+1,Tarapacá,Iquique,Luis Domingo Milla,PDG,,2025
+1,Tarapacá,Iquique,Giovanna Trincado Avilés,RN,,2025
+1,Tarapacá,Iquique,Néstor Jofré Núñez,RN,,2025
+1,Tarapacá,Iquique,Francisco Lincheo Torrejón,DEM,,2025
+1,Tarapacá,Iquique,Mauricio Schmidt Silva,UDI,,2022
+1,Tarapacá,Iquique,Lorena Ramírez Palma,REP,,2025
+1,Tarapacá,Iquique,Anally Ferreira Herrera,DC,,2025
+1,Tarapacá,Iquique,Lautaro Lobos Lara,PPD,,2025
+1,Tarapacá,Iquique,Octavio López Ávalos,AH,,2025
+1,Tarapacá,Iquique,Jorge Muñoz González,REP,,2025
+1,Tarapacá,Tamarugal,Hugo Estica Esteban,DC,,2025
+1,Tarapacá,Tamarugal,Eduardo Mamani Mamani,RN,,2018
+1,Tarapacá,Tamarugal,Lucero Callpa Flores,DC,,2025
+5,Valparaíso,Valparaíso I (Norte),Marcela Varas Fuentes,PPD,,2025
+5,Valparaíso,Valparaíso I (Norte),Tania Valenzuela Rossi,FA,,2018
+5,Valparaíso,Valparaíso I (Norte),Javier Venegas Muñoz,REP,,2025
+5,Valparaíso,Valparaíso I (Norte),Osvaldo Urrutia Soto,UDI,,2025
+5,Valparaíso,Valparaíso I (Norte),Catalina Thauby Krebs,REP,,2025
+5,Valparaíso,Valparaíso II (Sur),Paula Rosso Montenegro,FA,,2025
+5,Valparaíso,Valparaíso II (Sur),Omar Valdivia Álvarez,PPD,,2025
+5,Valparaíso,Valparaíso II (Sur),José Luis Miranda Muñoz,REP,,2022
+5,Valparaíso,Valparaíso II (Sur),Paulina Yáñez Gula,REP,,2025
+5,Valparaíso,Isla de Pascua,Sabrina Tuki Pont,EVOP,,2025
+5,Valparaíso,Isla de Pascua,Francisco Haoa Hotus,IND,PS,2025
+5,Valparaíso,Los Andes,María Rodríguez Herrera,IND,FRVS,2018
+5,Valparaíso,Los Andes,Edith Quiroz Ortiz,RN,,2018
+5,Valparaíso,Marga Marga,María Rubilar Muñoz,FA,,2025
+5,Valparaíso,Marga Marga,Emmanuel Olfos Vargas,IND,RN,2025
+5,Valparaíso,Marga Marga,Elsa Bueno Cortés,REP,,2025
+5,Valparaíso,Marga Marga,Cristián Fuentes Duque,REP,,2025
+5,Valparaíso,Petorca,Juan Ibacache Ibacache,RN,,2025
+5,Valparaíso,Petorca,Christian Pinilla Ibacache,REP,,2025
+5,Valparaíso,Quillota,Giselle Ahumada Espina,IND,PC,2025
+5,Valparaíso,Quillota,Felipe Córdoba Araya,REP,,2025
+5,Valparaíso,Quillota,Lautaro Correa Castillo,IND,PS,2025
+5,Valparaíso,San Antonio,Romy Farías Caballero,DC,,2025
+5,Valparaíso,San Antonio,Mauricio López Castillo,REP,,2025
+5,Valparaíso,San Antonio,Paola Zamorano Arratia,RN,,2022
+5,Valparaíso,San Felipe,Rodolfo Silva González,IND,RN,2025
+5,Valparaíso,San Felipe,Maricel Martínez Vicencio,PPD,,2025
+5,Valparaíso,San Felipe,Fernando Astorga Terraza,REP,,2025
+16,Ñuble,Diguillín,Carlos Chandía Bravo,UDI,,2025
+16,Ñuble,Diguillín,Christopher Casanova González,REP,,2025
+16,Ñuble,Diguillín,María Acuña Olivera,REP,,2025
+16,Ñuble,Diguillín,Bárbara Hennig Godoy,RN,,2025
+16,Ñuble,Diguillín,Marcelo Cifuentes Cifuentes,PS,,2025
+16,Ñuble,Diguillín,Mario Urra Zambrano,IND,DC,2025
+16,Ñuble,Diguillín,Geraldine Aravena Godoy,PSC,,2025
+16,Ñuble,Diguillín,Daniela Guzmán Yévenes,PS,,2025
+16,Ñuble,Itata,Dalibor Franulic Muñoz,RN,,2025
+16,Ñuble,Itata,Carlos Garrido Cárcamo,UDI,,2025
+16,Ñuble,Itata,Iter Stuardo Malverde,IND,DC,2022
+16,Ñuble,Itata,Wilson Ponce Hernández,IND,PR,2025
+16,Ñuble,Punilla,Lorena Jardua Campos,UDI,,2025
+16,Ñuble,Punilla,Sergio Ruiz Aedo,IND,RN,2025
+16,Ñuble,Punilla,Pablo Jiménez Acuña,PS,,2025
+16,Ñuble,Punilla,Arnoldo Jiménez Venegas,IND,PR,2022
+8,Biobío,Concepción I (Norte),Christian Arellano Vera,REP,,2025
+8,Biobío,Concepción I (Norte),Jaime Peñailillo Garrido,IND,PS,2025
+8,Biobío,Concepción I (Norte),Larry Sandoval Lara,UDI,,2025
+8,Biobío,Concepción I (Norte),Luis Santibáñez Bastidas,REP,,2025
+8,Biobío,Concepción I (Norte),Marcelo Rivera Arancibia,PR,,2025
+8,Biobío,Concepción I (Norte),Pedro Seguel Monsalve,PSC,,2025
+8,Biobío,Concepción II (Centro),Alan Bastías Urrutia,DEM,,2025
+8,Biobío,Concepción II (Centro),Claudio Lapostol Vargas,REP,,2025
+8,Biobío,Concepción II (Centro),Patricio Kuhn Artigues,UDI,,2025
+8,Biobío,Concepción II (Centro),Pedro Venegas Castro,DC,,2025
+8,Biobío,Concepción II (Centro),Yanina Contreras Álvarez,PSC,,2022
+8,Biobío,Concepción II (Centro),Yasna Jaramillo Riquelme,REP,,2025
+8,Biobío,Concepción III (Sur),Américo Mondaca Daza,REP,,2025
+8,Biobío,Concepción III (Sur),Andrés Arroyo Muñoz,PSC,,2025
+8,Biobío,Concepción III (Sur),Anselmo Peña Rodríguez,RN,,2025
+8,Biobío,Concepción III (Sur),Francisco Reyes Aguayo,PPD,,2025
+8,Biobío,Concepción III (Sur),Gonzalo Osorio Rioseco,FA,,2025
+8,Biobío,Concepción III (Sur),Tamara Concha Cabrera,PC,,2025
+8,Biobío,Biobío,Ignacio Fica Espinoza,RN,,2025
+8,Biobío,Biobío,Juan Carlos Villanueva Cabas,DC,,2025
+8,Biobío,Biobío,Juan Medina Martínez,IND,PR,2025
+8,Biobío,Biobío,María Núñez Ramírez,REP,,2025
+8,Biobío,Biobío,Robert Córdova Bustos,IND,PS,2022
+8,Biobío,Biobío,Enrique Krause Lobos,UDI,,2025
+8,Biobío,Arauco,Angelo Millamán López,REP,,2025
+8,Biobío,Arauco,Christopher Gengnagel Carrasco,RN,,2018
+8,Biobío,Arauco,Cristian Medina Cea,IND,UDI,2025
+8,Biobío,Arauco,Leonidas Peña Henríquez,PC,,2022
+7,Maule,Curicó,Dominique Schlack Silva,REP,,2025
+7,Maule,Curicó,Gaby Fuentes Yáñez,RN,,2022
+7,Maule,Curicó,Román Pavez López,IND,PR,2022
+7,Maule,Curicó,Igor Villarreal Guajardo,FA,,2025
+7,Maule,Curicó,Mirtha Segura Ovalle,UDI,,2018
+7,Maule,Curicó,Roberto García Parra,DC,,2022
+7,Maule,Talca,Silvio del Río Jiménez,PR,,2025
+7,Maule,Talca,Paola Guajardo Oyarce,RN,,2022
+7,Maule,Talca,Gonzalo Montero Viceros,RN,,2025
+7,Maule,Talca,Raphael Zúñiga Mendoza,UDI,,2025
+7,Maule,Talca,Patricio Domínguez Ibarra,DC,,2025
+7,Maule,Talca,Sergio Aguiló Melo,PS,,2025
+7,Maule,Talca,Rossana García Chevecich,REP,,2025
+7,Maule,Linares,Pablo Gutiérrez Pareja,IND,PPD,2022
+7,Maule,Linares,Ismael Fuentes Castro,IND,UDI,2025
+7,Maule,Linares,Almiro Garrido Cáceres,UDI,,2025
+7,Maule,Linares,Cecilia Parham Mucarquer,RN,,2018
+7,Maule,Linares,Francisco Durán Ramírez,RN,,2025
+7,Maule,Cauquenes,Juan Andrés Muñoz Saavedra,RN,,2018
+7,Maule,Cauquenes,Francisco Ruíz Muñoz,REP,,2025

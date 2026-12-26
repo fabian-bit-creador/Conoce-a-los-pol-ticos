@@ -1,0 +1,1207 @@
+codigo,comuna,nombre,partido,cupo
+1101,Iquique,Martín Lonza Munizaga,IND,UDI
+1101,Iquique,Sebastián Vergara Alfaro,AH,
+1101,Iquique,Domingo Campodónico Saluzzi,REP,
+1101,Iquique,Rodrigo Oliva Vicentelo,IND,FA
+1101,Iquique,Washington Santos Artos,FRVS,
+1101,Iquique,Roxana Vigueras Cherres,PL,
+1101,Iquique,Néstor Jofré Cáceres,RN,
+1101,Iquique,Carolina Valdés Díaz,IND,PDG
+1101,Iquique,Washington Maldonado Maya,IND,PS
+1101,Iquique,Cristián Barra Fasciani,REP,
+1402,Camiña,Wendy Viza Aguilar,IND,FRVS
+1402,Camiña,Sandra Chapalla Mamani,IND,
+1402,Camiña,Macarena Véliz Mamani,IND,
+1402,Camiña,Emiliano Choque Mamani,RN,
+1402,Camiña,Manuel Linares Salazar,RN,
+1402,Camiña,Esteban García Cáceres,RN,
+1403,Colchane,Felino García Choque,RN,
+1403,Colchane,Joel Gómez Mamani,IND,DEM
+1403,Colchane,Javier Mamani Challapa,IND,DEM
+1403,Colchane,Maribel Mamani García,IND,FRVS
+1403,Colchane,Jenny Choque García,IND,FRVS
+1403,Colchane,Pamela Castro Choque,IND,DEM
+2101,Antofagasta,Patricio Aguirre Ramírez,REP,
+2101,Antofagasta,Camilo Kong Pineda,FA,
+2101,Antofagasta,Ignacio Pozo Piña,IND,PR
+2101,Antofagasta,Norma Leiva Escalona,PS,
+2101,Antofagasta,Karina Guzmán Arias,FRVS,
+2101,Antofagasta,Waldo Valderrama Salazar,PC,
+2101,Antofagasta,Carolina Rivera González,EVOP,
+2101,Antofagasta,Dinko Rendic Véliz,IND,RN
+2101,Antofagasta,María Tapia Zepeda,PDG,
+2101,Antofagasta,Claudio Aguirre Vergara,REP,
+2103,Sierra Gorda,Ramón Luis Vega Fernández,IND,RN
+2103,Sierra Gorda,Wladimir Fernández Cuevas,RN,
+2103,Sierra Gorda,Carlos Sepúlveda Lazo,PS,
+2103,Sierra Gorda,René Ramos López,PS,
+2103,Sierra Gorda,Mauricio Alejandro Campillay Díaz,DC,
+2103,Sierra Gorda,Julio Alberto Echeverría Rivera,,
+2202,Ollagüe,Luis Anza Achu,UDI,
+2202,Ollagüe,Javier Condori Quispe,UDI,
+2202,Ollagüe,Luis Cutipa Cayo,IND,PS
+2202,Ollagüe,Julia del Carmen Pizarro Rojas,RN,
+2202,Ollagüe,Karen Edith Salinas Sánchez,FRVS,
+2202,Ollagüe,Luis Alberto Fernández Condori,IND,DEM
+3101,Copiapó,Patricia Hurtado Loyola,REP,
+3101,Copiapó,Juan Rico Fuentes,IND,
+3101,Copiapó,Pedro Bedoya Barrios,IND,UDI
+3101,Copiapó,Deysi López Cifuentes,PSC,
+3101,Copiapó,Carolina de la Carrera Pradenas,RN,
+3101,Copiapó,Rodrigo Rojas Tapia,IND,PR
+3101,Copiapó,Nilda González González,PS,
+3101,Copiapó,Kenssel Rojas Castro,PC,
+3102,Caldera,Claudio Álvarez Robles,PS,
+3102,Caldera,Daisy Cortés Dorador,PS,
+3102,Caldera,Rebeca Salinas Bernal,PS,
+3102,Caldera,Luisa Collarte Márquez,RN,
+3102,Caldera,Christian Muñoz Tapia,PR,
+3102,Caldera,Zarko Sepúlveda Machuca,PPD,
+3103,Tierra Amarilla,Iván Rocha Carvajal,IND,
+3103,Tierra Amarilla,Walter Cortés Cortés,PPD,
+3103,Tierra Amarilla,Magaly Cortés Mercado,RN,
+3103,Tierra Amarilla,Raphael Campusano Pardo,DC,
+3103,Tierra Amarilla,Delfina Marcoletab Báez,PC,
+3103,Tierra Amarilla,Rubén Hidalgo Órdenes,FRVS,
+3201,Chañaral,Luis Campusano Kemp,RN,
+3201,Chañaral,Sebastián González Godoy,PC,
+3201,Chañaral,Eduardo Páez Olivares,PR,
+3201,Chañaral,Ema Arnello Torres,IND,PS
+3201,Chañaral,Joice Tabilo Padilla,IND,FRVS
+3201,Chañaral,John Silva Mandiola,UDI,
+3202,Diego de Almagro,Hugo Rodríguez Castillo,PC,
+3202,Diego de Almagro,Jorge Campos Espinoza,PC,
+3202,Diego de Almagro,Mauricio Rivera Carvajal,FA,
+3202,Diego de Almagro,Luis Castro Araya,RN,
+3202,Diego de Almagro,Marco Garrido Araya,IND,RN
+3202,Diego de Almagro,Yorka Riffo Pérez,IND,FRVS
+3302,Alto del Carmen,Javiera Álvarez Álvares,IND,RN
+3302,Alto del Carmen,Homero Campillay Iriarte,IND,
+3302,Alto del Carmen,Jorge Bórquez Olivares,IND,RN
+3302,Alto del Carmen,Luis Paredes Ramírez,UDI,
+3302,Alto del Carmen,Maritza Peña Morales,PR,
+3302,Alto del Carmen,Bladimir Bolados Rivera,IND,
+3303,Freirina,Donald Esbry Ramírez,,
+3303,Freirina,Jose Araya Gonzalez,,
+3303,Freirina,Juan Vega Castillo,,
+3303,Freirina,Claudio Lazcano Rojas,,
+3303,Freirina,Adolfo Cepeda Yañez,,
+3303,Freirina,Claudia Jofré Escobar,,
+4101,La Serena,Alejandro Astudillo Olguín,REP,
+4101,La Serena,María Prouvay Cornejo,REP,
+4101,La Serena,Francisca Barahona Araya,RN,
+4101,La Serena,Marcela Demke Marín,RN,
+4101,La Serena,Luisa Jinete Cárcamo,UDI,
+4101,La Serena,Cristian Marín Pastén,PR,
+4101,La Serena,Matías Espinosa Morales,PS,
+4101,La Serena,Gladys Marín Ossandón,PC,
+4101,La Serena,Rayén Pojomovsky Aliste,IND,PC
+4101,La Serena,Camilo Araya Plaza,IND,FA
+4103,Andacollo,Javier Cifuentes González,PC,
+4103,Andacollo,Luis Toledo,PS,
+4103,Andacollo,Cesar Rojas Fuentes,IND,DC
+4103,Andacollo,Joaquín Rojas Cepeda,IND,
+4103,Andacollo,René Olivarez Cortes,IND,UDI
+4103,Andacollo,Ana Jeraldo Ramos,RN,
+4201,Illapel,José Luis Núñez Núñez,IND,
+4201,Illapel,Fabián Olivares Hidalgo,IND,
+4201,Illapel,Hermosina Mánquez Olivares,DC,
+4201,Illapel,Janet Araya Rocco,IND,FRVS
+4201,Illapel,María Díaz Vega,PPD,
+4201,Illapel,Eduardo Cortés Mánquez,IND,DC
+4204,Salamanca,José Peña González,IND,UDI
+4204,Salamanca,Ángel Barraza Pinto,PC,
+4204,Salamanca,Manuel Cuevas Saavedra,PPD,
+4204,Salamanca,Carlos Cepeda Ramírez,IND,PS
+4204,Salamanca,Franco Cereijo Varela,PDG,
+4204,Salamanca,Jaqueline Briceño Salinas,RN,
+4301,Ovalle,Ricardo Rojas Vergara,PC,
+4301,Ovalle,Víctor Lara Ramírez,IND,
+4301,Ovalle,Teodosio Guerrero Cruz,RN,
+4301,Ovalle,Fanny Vega Araya,PC,
+4301,Ovalle,David Álvarez Lara,RN,
+4301,Ovalle,Armando Mondaca Contreras,IND,
+4301,Ovalle,Víctor Venegas Aracena,REP,
+4301,Ovalle,Cristián Rojas Molina,DC,
+4302,Combarbalá,Nelson Pizarro Cortés,IND,REP
+4302,Combarbalá,Juan Castillo Castillo,IND,PPD
+4302,Combarbalá,Iván Guzmán Araya,IND,RN
+4302,Combarbalá,Yerko Gómez Cortes,IND,RN
+4302,Combarbalá,Carlos Castro Rubina,IND,
+4302,Combarbalá,Claudia Ávalos Roblero,IND,FA
+4304,Punitaqui,Jaime Eduardo Palma Gallardo,IND,
+4304,Punitaqui,Constanza Alejandra Fuentealba Araya,IND,
+4304,Punitaqui,Adrián Luciano Valdivia Segovia,DEM,
+4304,Punitaqui,Noelia Loreto Aguilera Zepeda,DEM,
+4304,Punitaqui,Cedelinda Carmen Valdivia Moreno,IND,
+4304,Punitaqui,Luciano Andrés Riveros Araya,IND,
+5101,Valparaíso,Miguel Vergara González,REP,
+5101,Valparaíso,Valentina Véliz González,REP,
+5101,Valparaíso,Leonardo Contreras Neira,RN,
+5101,Valparaíso,Dante Iturrieta Méndez,UDI,
+5101,Valparaíso,Jorge López Morales,PDG,
+5101,Valparaíso,Alicia Zúñiga Valencia,PC,
+5101,Valparaíso,Lukas Cáceres Costa,FA,
+5101,Valparaíso,Thelmo Aguilar Rojas,IND,FA
+5101,Valparaíso,Vicente Celedón Collao,IND,FRVS
+5101,Valparaíso,Jazmin Murillo Jorquera,IND,PPD
+5102,Casablanca,Ilse Ponce Álvarez,RN,
+5102,Casablanca,Iván Durán Palma,IND,UDI
+5102,Casablanca,Felipe Molina Lagos,IND,UDI
+5102,Casablanca,Manuel Vera Delgado,IND,DC
+5102,Casablanca,Álex Santander Carrasco,FA,
+5102,Casablanca,José Cartagena Ilabaca,FA,
+5103,Concón,Ricardo Urenda Herencia,IND,EVOP
+5103,Concón,Paulina Zúñiga Guevara,REP,
+5103,Concón,María José Aguirre Neuenschwander,IND,EVOP
+5103,Concón,Jorge Valdovinos Gómez,IND,RN
+5103,Concón,Alberto Fernández López,PR,
+5103,Concón,Elda Arteaga Breiding,DC,
+5105,Puchuncaví,Andrea Lodi Recabarren,REP,
+5105,Puchuncaví,Benjamín Angulo Vega,FA,
+5105,Puchuncaví,Juan Pérez Herrera,UDI,
+5105,Puchuncaví,Rosa Berríos Lecaros,RN,
+5105,Puchuncaví,Agustín Valencia García,IND,DC
+5105,Puchuncaví,Juan Peña Bernal,IND,PS
+5107,Quintero,Marcelo Vergara Muñoz,REP,
+5107,Quintero,Marco Avendaño Valenzuela,RN,
+5107,Quintero,Gerardo Sandoval Latrille,IND,EVOP
+5107,Quintero,Antonio Aguayo Suárez,PPD,
+5107,Quintero,Mauricio Carrasco Pardo,IND,PR
+5107,Quintero,Mario González Ahumada,IND,PR
+5109,Viña del Mar,Verónica Parra Barahona,REP,
+5109,Viña del Mar,Andrés Solar Miranda,REP,
+5109,Viña del Mar,Francisco Mejías Díaz,REP,
+5109,Viña del Mar,José Tomás Bartolucci Schiappacasse,IND,UDI
+5109,Viña del Mar,Antonia Scarella Chamy,IND,UDI
+5109,Viña del Mar,Carlos Williams Arriola,IND,RN
+5109,Viña del Mar,Nancy Díaz Soto,FA,
+5109,Viña del Mar,Alejandro Aguilera Moya,FA,
+5109,Viña del Mar,Nicolás López Pimentel,PC,
+5109,Viña del Mar,Sandro Puebla Veas,IND,PS
+5201,Isla de Pascua,Simón Riroroko Campos,IND,RN
+5201,Isla de Pascua,Omar Veriveri Durán,IND,RN
+5201,Isla de Pascua,Pedro Edmunds Paoa,IND,PS
+5201,Isla de Pascua,Moiko Jara Pate,EVOP,
+5201,Isla de Pascua,Javiera Lira Hucke,PS,
+5201,Isla de Pascua,Ivonne Nahoe Zamora,PPD,
+5301,Los Andes,Patricio Cornejo Herrera,REP,
+5301,Los Andes,Mario Méndez Allendes,FRVS,
+5301,Los Andes,Marta Yochum Gajardo,UDI,
+5301,Los Andes,Marianella Benavides Cárdenas,IND,PPD
+5301,Los Andes,Nelson Vergara Henríquez,IND,FRVS
+5301,Los Andes,Juan Montenegro González,IND,UDI
+5302,Calle Larga,Alex Cabezas Herrera,IND,
+5302,Calle Larga,Bárbara Farías Viguera,PS,
+5302,Calle Larga,Sebastián Orosco Ahumada,IND,PS
+5302,Calle Larga,Carlos Espinoza Barrera,IND,DC
+5302,Calle Larga,Juan Villarroel Salinas,RN,
+5302,Calle Larga,Gabriel Bianchini Frost,RN,
+5402,Cabildo,Sebastián Carvajal Araya,IND,PC
+5402,Cabildo,Rodrigo Poblete Saavedra,IND,RN
+5402,Cabildo,Fernando Olmos Saavedra,IND,RN
+5402,Cabildo,Constanza Chacana Carvajal,IND,PR
+5402,Cabildo,Ignacio Miranda Morales,DC,
+5402,Cabildo,Cecilia Vera Miranda,IND,PPD
+5403,Papudo,José Salinas Gutiérrez,IND,UDI
+5403,Papudo,Juan Hernán Gallardo Sagredo,RN,
+5403,Papudo,Gonzalo Olmos Fernández,IND,DC
+5403,Papudo,Cecilia Rivera Godoy,IND,PPD
+5403,Papudo,Daniel Muñoz Navarro,IND,FA
+5403,Papudo,Juan Ignacio Reinoso Méndez,IND,RN
+5405,Zapallar,Sebastián Chacana Basaez,UDI,
+5405,Zapallar,Reinaldo Fernández Silva,IND,PL
+5405,Zapallar,Luis Guajardo Abarca,RN,
+5405,Zapallar,Carmen Ringeling Vicuña,IND,RN
+5405,Zapallar,Cecilia García-Huidobro Moroder,IND,RN
+5405,Zapallar,Danilo Fernández Peña,PS,
+5501,Quillota,Benjamín Canelo Pizarro,REP,
+5501,Quillota,Daniela Cisternas Meriño,PC,
+5501,Quillota,Regina Brito Jeria,RN,
+5501,Quillota,Carlos Pacheco Díaz,PR,
+5501,Quillota,Karen Madrid Oyarzo,PPD,
+5501,Quillota,Mauricio Ávila Pino,DC,
+5501,Quillota,Eduardo Ormazábal Mayol,IND,DC
+5501,Quillota,José Antonio Rebolar Rivas,RN,
+5502,La Calera,Juan Reyes Reyes,DC,
+5502,La Calera,Miguel Cabrera Valdivia,FA,
+5502,La Calera,Patricio Riveros Zepeda,RN,
+5502,La Calera,Sandra Peralta Balcaza,PC,
+5502,La Calera,Rodolfo Bravo Cerda,REP,
+5502,La Calera,John Silva Carrasco,IND,DC
+5503,Hijuelas,Sergio Sánchez,IND,RN
+5503,Hijuelas,Cristian Ahumada,IND,RN
+5503,Hijuelas,Gladys Verdugo Palma,PS,
+5503,Hijuelas,Aroldo Vargas,PS,
+5503,Hijuelas,Jenny Vicencio,REP,
+5503,Hijuelas,Viviana Hernández,IND,PDG
+5601,San Antonio,Danilo Rojas Barahona,RN,
+5601,San Antonio,Edinson Rodrigo Henríquez Quezada,IND,RN
+5601,San Antonio,Manuel Palominos Pérez,REP,
+5601,San Antonio,Manuel Meza Hinojosa,DC,
+5601,San Antonio,Alexis Lizama Abarca,PR,
+5601,San Antonio,José Manuel Ibarra Ibarra,IND,FA
+5601,San Antonio,Paola Améstica González,PS,
+5601,San Antonio,Sofía Contreras Concha,IND,
+5602,Algarrobo,José Olivo Basaure,REP,
+5602,Algarrobo,Carol Velásquez Barra,IND,DC
+5602,Algarrobo,Luis Núñez Berrios,RN,
+5602,Algarrobo,María Vidal Marín,IND,FA
+5602,Algarrobo,José Luis Rojas Aguilar,IND,UDI
+5602,Algarrobo,Jessica García Phillips,IND,DC
+5603,Cartagena,Myriam García Arévalo,IND,UDI
+5603,Cartagena,Marco Verdala Urzúa,IND,RN
+5603,Cartagena,Rodrigo García Tapia,PPD,
+5603,Cartagena,Ángel Armijo Ampuero,IND,PR
+5603,Cartagena,Pamela Álvarez Morales,FA,
+5603,Cartagena,Jessica Palma Aravena,IND,PPD
+5604,El Quisco,Karime Claudia Chamal Ormeño,RN,
+5604,El Quisco,Luis Alfredo Álvarez Bianchi,IND,UDI
+5604,El Quisco,Marcia Iturra Miranda,IND,PS
+5604,El Quisco,Sandra Sánchez Flores,IND,PR
+5604,El Quisco,Guillermo Hernan Romo Díaz,PC,
+5604,El Quisco,Alexis Esteban Muñoz Diaz,FA,
+5605,El Tabo,Claudia Pilar Aracena Carreño,FA,
+5605,El Tabo,Karina Soto Benavides,PS,
+5605,El Tabo,Regina Hito Becerra,UDI,
+5605,El Tabo,José Urrea Castañeda,RN,
+5605,El Tabo,Joel Arturo Aravena Cisternas,,
+5605,El Tabo,Francisco Lagos Cortés,PR,
+5606,Santo Domingo,Germán Mayo De Goyeneche,REP,
+5606,Santo Domingo,Carla González León,EVOP,
+5606,Santo Domingo,Felipe Soto Abarca,IND,
+5606,Santo Domingo,Fabiola Contreras Fuentes,DC,
+5606,Santo Domingo,Cristina Huerta Farias,RN,
+5606,Santo Domingo,Claudio Nuñez Agüero,UDI,
+5702,Catemu,Richard Concha Bruna,IND,RN
+5702,Catemu,Belen Guerreño Zamora,IND,FA
+5702,Catemu,Claudia Villar Ahumada,IND,PL
+5702,Catemu,Isabel Salas Vega,PPD,
+5702,Catemu,Guillermo Vásquez Oliveros,PPD,
+5702,Catemu,Jessica González Silva,IND,RN
+5705,Putaendo,Carlos Sebastián Gallardo Lobos,PC,
+5705,Putaendo,Luis Jimenez Cortéz,,
+5705,Putaendo,Sebastián Alberto Caldera Caldera,REP,
+5705,Putaendo,Angélica Leiva Henríquez,IND,PS
+5705,Putaendo,Susana Silva Herrera,REP,
+5705,Putaendo,Francisco Javier Casas Muñoz,IND,
+5706,Santa María,Edison Danilo Arancibia Brante,RN,
+5706,Santa María,Marisol Ponce Cisterna,UDI,
+5706,Santa María,Miguel Muñoz Soto,IND,UDI
+5706,Santa María,Abel Augusto Valdivia Rozas,IND,
+5706,Santa María,María Cristina Meza Espinoza,PPD,
+5706,Santa María,José Grbic Bernal,RN,
+5801,Quilpué,Marco Aguirre Núñez,REP,
+5801,Quilpué,Paola Toledo Orellana,REP,
+5801,Quilpué,Mónica Neira Elgueta,REP,
+5801,Quilpué,Laura González Navarro,RN,
+5801,Quilpué,Javier Cortés Zapata,IND,RN
+5801,Quilpué,Renzo Aranda Contreras,DC,
+5801,Quilpué,Francisco Villegas Alegre,FA,
+5801,Quilpué,Paula Castro Astudillo,IND,FA
+5802,Limache,Victoria Ladrón de Guevara Astudillo,REP,
+5802,Limache,Alexis Ahumada Gómez,UDI,
+5802,Limache,Danilo Sandoval Sarabia,IND,UDI
+5802,Limache,Matías Irarrázabal Gutiérrez,RN,
+5802,Limache,Paula Abarca Carrizo,IND,RN
+5802,Limache,Álvaro Zamora Pérez,PS,
+5804,Villa Alemana,Alejandro Gazmuri Sanhueza,REP,
+5804,Villa Alemana,Daniel Erraz Levaggi,REP,
+5804,Villa Alemana,Roberto Morgado Oyarzún,RN,
+5804,Villa Alemana,Marcelo Góngora Carvajal,DC,
+5804,Villa Alemana,Ignacio Navarro Moyano,PC,
+5804,Villa Alemana,Guillermo Barra Arancibia,IND,
+5804,Villa Alemana,Jeannette Lizana Díaz,REP,
+5804,Villa Alemana,Fernanda Ternicier Andrades,IND,
+6101,Rancagua,Graciela Reinoso Jara,REP,
+6101,Rancagua,María Sagredo Palacios,FA,
+6101,Rancagua,Danilo Jorquera Vidal,PC,
+6101,Rancagua,Arturo Jara Carrasco,IND,UDI
+6101,Rancagua,Edwin Perrett Rojas,REP,
+6101,Rancagua,María Orueta de Val,RN,
+6101,Rancagua,Cristián Toledo Ponce,IND,PR
+6101,Rancagua,Patricio Henríquez Henríquez,PS,
+6101,Rancagua,Rómulo Burgos Pissani,IND,
+6101,Rancagua,Luis Guerra Pino,REP,
+6102,Codegua,Juan Carrasco,IND,
+6102,Codegua,Franco Valenzuela,IND,
+6102,Codegua,Claudia Zamorano,IND,
+6102,Codegua,Alex Pedraza,UDI,
+6102,Codegua,Sebastián Padilla,IND,
+6102,Codegua,Ana María Silva,DC,
+6103,Coinco,Mauricio Aránguiz Moya,FA,
+6103,Coinco,Carlos Ramos Araya,UDI,
+6103,Coinco,Joana Ramos Riveros,FA,
+6103,Coinco,Héctor Orellana Sánchez,RN,
+6103,Coinco,Belén Atenas Gálvez,PS,
+6103,Coinco,Meliza Zúñiga Pérez,PS,
+6104,Coltauco,José Manuel Vial,,
+6104,Coltauco,Teresa Echeverría Medina,,
+6104,Coltauco,Hemardo Sánchez Huerta,,
+6104,Coltauco,Sandra Martínez Salas,,
+6104,Coltauco,Leicy Rivera Abarca,,
+6104,Coltauco,Otilio Zúñiga Acevedo,,
+6105,Doñihue,Mario Pérez Pérez,,
+6105,Doñihue,Paulo Morales Arriagada,,
+6105,Doñihue,Pía Droguett Rojas,,
+6105,Doñihue,Juan Pérez Riveros,,
+6105,Doñihue,Katherine Aros González,,
+6105,Doñihue,Franco San Martín Carrasco,,
+6106,Graneros,Carlos Antonio Ávila Parraguez,IND,
+6106,Graneros,Teresa Carmen Elgueta Moreno,IND,PR
+6106,Graneros,Valentina Paz Segovia Donoso,PL,
+6106,Graneros,Angélica del Carmen Moreno Miranda,RN,
+6106,Graneros,Natalia Espinoza Valerio,IND,
+6106,Graneros,Thae Loiza Galaz,PPD,
+6111,Olivar,Carlos Miranda González,,
+6111,Olivar,Eduardo Cáceres Fernández,,
+6111,Olivar,Estefano Reyes Álvarez,,
+6111,Olivar,Vicente Allende Palma,,
+6111,Olivar,Carlos Castillo González,,
+6111,Olivar,Rosa Pino Garay,,
+6112,Peumo,Patricio Zamorano Orellana,IND,RN
+6112,Peumo,Miguel Ángel Sáez Ríos,IND,AMAR
+6112,Peumo,Regina Bustos Carreño,IND,RN
+6112,Peumo,Manuel González Torres,UDI,
+6112,Peumo,Esteban Gregorio Martínez Rubio,IND,FA
+6112,Peumo,José Chávez Pérez,PPD,
+6115,Rengo,José Díaz Rojas,FA,
+6115,Rengo,María Angélica Briones Saavedra,PPD,
+6115,Rengo,Marcelo Pino Placencia,REP,
+6115,Rengo,Renato Díaz Rojas,IND,RN
+6115,Rengo,Marcos José Gatica Emparanza,IND,RN
+6115,Rengo,Juan Francisco Contreras Valdés,IND,RN
+6117,San Vicente,Juan Francisco Ramírez Maturana,RN,
+6117,San Vicente,Daniel Jesús Umaña Donoso,RN,
+6117,San Vicente,María Ignacia Castro Rojas,UDI,
+6117,San Vicente,Patricio Lobos Muñoz,DC,
+6117,San Vicente,Gladys Monserrat Esparza Silva,REP,
+6117,San Vicente,Victor Fabían Gálvez Trujillo,DC,
+6206,Paredones,José Manuel Castro,RN,
+6206,Paredones,Nelson Muñoz Reyes,IND,UDI
+6206,Paredones,Manuel Valenzuela Romero,IND,FRVS
+6206,Paredones,Patricio Pérez Pastene,IND,DEM
+6206,Paredones,Camilo Chávez López,PR,
+6206,Paredones,Luis Navarro López,DC,
+6301,San Fernando,Matías Álvarez Adriasola,REP,
+6301,San Fernando,Marta Cádiz Coppia,IND,UDI
+6301,San Fernando,María José Alemán Urbina,RN,
+6301,San Fernando,Cristian Calderón Letelier,PC,
+6301,San Fernando,Juan Muñoz Silva,IND,PEV
+6301,San Fernando,Paz Belén Rodríguez Zúñiga,PS,
+6302,Chépica,José Cepeda Navarro,,
+6302,Chépica,Óscar Cornejo Díaz,UDI,
+6302,Chépica,Otilia Henríquez Zúñiga,UDI,
+6302,Chépica,Tito Arenas Correa,RN,
+6302,Chépica,Claudio Muñoz Sandoval,PS,
+6302,Chépica,Manuel Durán Quinteros,IND,PR
+6303,Chimbarongo,Marisol Guajardo,FRVS,
+6303,Chimbarongo,Patricio Guerra,PR,
+6303,Chimbarongo,Alejandro Arenas,RN,
+6303,Chimbarongo,Jorge Farias,IND,RN
+6303,Chimbarongo,Luis Quezada,DC,
+6303,Chimbarongo,Sergio Osorio,UDI,
+6310,Santa Cruz,Luis Mella Carvajal,UDI,
+6310,Santa Cruz,Rosita Slack Rojas,IND,
+6310,Santa Cruz,Luis Leonardo Piña Gómez,RN,
+6310,Santa Cruz,Yasna Mancilla Huichaqueo,IND,
+6310,Santa Cruz,Juan Sebastian Dutzan Muñoz,IND,
+6310,Santa Cruz,Rossana Fátima González Vargas,DC,
+7101,Talca,Patricio Mena Gutiérrez,RN,
+7101,Talca,Cristofer Moller Badilla,RN,
+7101,Talca,Melania Moya Plaza,PC,
+7101,Talca,Rodrigo Poblete Reyes,PS,
+7101,Talca,Paula Retamal Retamal,PR,
+7101,Talca,Marcelo Rojas García,IND,UDI
+7101,Talca,Juan Valdebenito Mansilla,IND,RN
+7101,Talca,Manuel Yáñez Olave,RN,
+7101,Talca,Mauricio Zeballos Alfaro,REP,
+7101,Talca,Ximena Bernal González,RN,
+7102,Constitución,Franco Aravena González,UDI,
+7102,Constitución,Michael Alejandro García Alegría,,
+7102,Constitución,Richard Rodríguez Guajardo,UDI,
+7102,Constitución,Francisco Candia Cabrera,,
+7102,Constitución,Carlos Rogelio Segovia Letelier,RN,
+7102,Constitución,Carlos del Carmen Zúñiga Díaz,PC,
+7103,Curepto,Armando González Aguilar,RN,
+7103,Curepto,Álvaro Leiva González,IND,RN
+7103,Curepto,René Concha González,PPD,
+7103,Curepto,Orlando Iceta Herrera,IND,PPD
+7103,Curepto,Vania Cáceres Martínez,,
+7103,Curepto,Makarena Morales Albornoz,IND,UDI
+7104,Empedrado,Claudio Tejos Espinoza,IND,
+7104,Empedrado,Romilio Rojas Yáñez,IND,RN
+7104,Empedrado,Marcela Riquelme Faúndez,IND,
+7104,Empedrado,Manuel Báez Gajardo,IND,
+7104,Empedrado,Fernanda Arellano Tejos,IND,RN
+7104,Empedrado,Alejandro Tejos Pereira,,
+7106,Pelarco,Christian Acuña Herrera,UDI,
+7106,Pelarco,Ricardo Patricio Gómez Casanova,UDI,
+7106,Pelarco,Gissel Soto Olave,RN,
+7106,Pelarco,Víctor Manuel Núñez Montecinos,RN,
+7106,Pelarco,Marcela Margarita Gutiérrez González,IND,DC
+7106,Pelarco,Héctor Enrique Gaete Peña,IND,REP
+7301,Curicó,Maria Pilar Contardo Jofré,IND,
+7301,Curicó,Paulina Bravo Valenzuela,PR,
+7301,Curicó,Raimundo Canquil Vargas,PS,
+7301,Curicó,Constanza Pinto Muñoz,REP,
+7301,Curicó,Edgardo Reyes Reyes,IND,
+7301,Curicó,Mario Undurraga Castelblanco,UDI,
+7301,Curicó,Francisco Sanz Abad,RN,
+7301,Curicó,Ivette Cheyre Serrano,UDI,
+7302,Hualañé,Claudio Pucher Lizama,IND,UDI
+7302,Hualañé,Pedro Fernando Sepúlveda Riveros,PPD,
+7302,Hualañé,Sergio Ramírez Núñez,PR,
+7302,Hualañé,Claudio González Ormazábal,PS,
+7302,Hualañé,Luis Álvarez Espinoza,IND,UDI
+7302,Hualañé,Patricia Alejandra Quezada Moreno,IND,RN
+7303,Licantén,Bruno González Acuña,,
+7303,Licantén,Fernando Calderón Farías,,
+7303,Licantén,Víctos Saaverda Benavides,,
+7303,Licantén,Maximiliano Muñoz Puerto,,
+7303,Licantén,Fredy Cabrera Jara,,
+7303,Licantén,Cristian Carrasco Céspedes,,
+7304,Molina,Cristian Martínez Hernández,,
+7304,Molina,Alejandro Ortiz Trejo,,
+7304,Molina,José Luiz Lizana,,
+7304,Molina,Ruperto Reyes Rojas,,
+7304,Molina,Francisco Valdés Lazo,,
+7304,Molina,Alejandra San Martín Rojas,,
+7306,Romeral,Leslie Castillo Matus,,
+7306,Romeral,Marco Dauvin Mora,,
+7306,Romeral,Juan Olivos Zerené,,
+7306,Romeral,Julio Saavedra Olguín,,
+7306,Romeral,Pablo Santelices San Martín,,
+7306,Romeral,Marisol Torres Quijada,,
+7309,Vichuquén,Carlos Muñoz Fuenzalida,UDI,
+7309,Vichuquén,Mauricio Véliz Bravo,IND,UDI
+7309,Vichuquén,Carolina Díaz Bravo,RN,
+7309,Vichuquén,Juan Pablo Fuenzalida Calquín,IND,RN
+7309,Vichuquén,Paulo Arellano Cuevas,IND,RN
+7309,Vichuquén,Carolina Tomic López,IND,PPD
+7402,Colbún,Ángel Cárter Ramos,PPD,
+7402,Colbún,Cornelio Carrasco Vásquez,IND,RN
+7402,Colbún,Lupercio Díaz Gutiérrez,IND,EVOP
+7402,Colbún,Luis Lazo Jara,PSC,
+7402,Colbún,Jeanette Molina,IND,RN
+7402,Colbún,Félix Martínez Martínez,IND,EVOP
+7404,Parral,José Antonio Valverde Valenzuela,IND,UDI
+7404,Parral,Teresa Hernández Mena,RN,
+7404,Parral,Juan Carlos Benavente Meza,IND,RN
+7404,Parral,José Maureira Maureira,PPD,
+7404,Parral,Adelqui Millar Bravo,IND,REP
+7404,Parral,Pablo Gutiérrez Alcaino,IND,REP
+7405,Retiro,Francisco Javier Leiva Guzmán,,
+7405,Retiro,José Aravena Jara,,
+7405,Retiro,Benjamín Pacheco Caro,,
+7405,Retiro,Magaly Elvira Moya Vallejos,,
+7405,Retiro,Cristian Andrés Ramos Ramos,,
+7405,Retiro,Gonzalo Emilio Espinoza Parada,,
+7407,Villa Alegre,María Teresa Pacheco Bravo,IND,PR
+7407,Villa Alegre,María Ignacia González Torres,DC,
+7407,Villa Alegre,Eduardo Bustamante Maureira,UDI,
+7407,Villa Alegre,Justo Rebolledo Araya,PS,
+7407,Villa Alegre,César Andrés Vallejos Yáñez,RN,
+7407,Villa Alegre,Luis Ángel Alegría Acuña,IND,FRVS
+7408,Yerbas Buenas,José Parra Parada,UDI,
+7408,Yerbas Buenas,Rodrigo González Villalobos,RN,
+7408,Yerbas Buenas,Flavio Hernán Ramos Gutiérrez,PPD,
+7408,Yerbas Buenas,Cristina Zehender Soto,DC,
+7408,Yerbas Buenas,Michael Méndez González,UDI,
+7408,Yerbas Buenas,Cristián Patricio Fuentealba Retamal,PR,
+8101,Concepción,Osvaldo Aqueveque Mendel,REP,
+8101,Concepción,Olimpia Riveros Ravelo,PC,
+8101,Concepción,Eric Riquelme Sanhueza,FA,
+8101,Concepción,Claudia Arriagada Parra,,
+8101,Concepción,Christian Paulsen Garbarino,UDI,
+8101,Concepción,Yulisa Ojeda Carrasco,PSC,
+8101,Concepción,Miguel Ángel Berríos Gárate,RN,
+8101,Concepción,Francisca Collipal Lagos,PSC,
+8101,Concepción,Oscar Ramírez Romero,DC,
+8101,Concepción,Andrea Estrada Arteaga,IND,UDI
+8103,Chiguayante,Eduardo Avello Cid,REP,
+8103,Chiguayante,Dangelo Gacitua Sanzana,PS,
+8103,Chiguayante,Sandra González Riquelme,PC,
+8103,Chiguayante,Carlos Hidalgo Figueroa,IND,RN
+8103,Chiguayante,Mayerlin Suárez Silva,FRVS,
+8103,Chiguayante,Juan Carlos Villalón Carrasco,IND,UDI
+8104,Florida,Ana Eugenia Gajardo Ruiz,IND,AMAR
+8104,Florida,Carolina Triviños Alarcón,IND,PR
+8104,Florida,Felipe Cabrera Herrera,IND,PS
+8104,Florida,Nicolás Verdejo González,EVOP,
+8104,Florida,Marcos Hidalgo Parra,UDI,
+8104,Florida,Jaqueline Barrientos Arratia,RN,
+8107,Penco,Héctor Peñailillo Núñez,IND,
+8107,Penco,Juan Manuel Viveros Esparza,UDI,
+8107,Penco,María Carolina Inostroza Verdugo,DC,
+8107,Penco,Leonardo Jara Jara,FRVS,
+8107,Penco,Fernando Torres Rubio,IND,PSC
+8107,Penco,Leslie Valenzuela Muñoz,UDI,
+8108,San Pedro de la Paz,José Caballero Gutiérrez,REP,
+8108,San Pedro de la Paz,Camila Ortiz Cáceres,FA,
+8108,San Pedro de la Paz,Jaime Weinborn Aravena,EVOP,
+8108,San Pedro de la Paz,Ximena Reyes Antipil,IND,PSC
+8108,San Pedro de la Paz,Edgar Navarrete Montecino,IND,FRVS
+8108,San Pedro de la Paz,Carmen Zapata Henríquez,RN,
+8108,San Pedro de la Paz,Yasna Mardones Sáez,REP,
+8108,San Pedro de la Paz,Rosa Carrillo Zambrano,PPD,
+8109,Santa Juana,Jonathan Yáñez Garrido,IND,FRVS
+8109,Santa Juana,Francisco Soto Recabal,UDI,
+8109,Santa Juana,Víctor Palma Cruces,RN,
+8109,Santa Juana,Fabián Riquelme Jara,IND,PSC
+8109,Santa Juana,Juan González Luengo,IND,FRVS
+8109,Santa Juana,Anita Saravia Vergara,IND,FRVS
+8111,Tomé,José Mardones Bustos,IND,UDI
+8111,Tomé,Francisca Zúñiga Pereira,PC,
+8111,Tomé,Carlos Concha Reyes,DC,
+8111,Tomé,Dimitri Riquelme Arellano,PS,
+8111,Tomé,Eduardo Aguilera Aguilera,IND,RN
+8111,Tomé,Betsua San Martín Muñoz,IND,DC
+8112,Hualpén,Matías Rifo Valeria,IND,FRVS
+8112,Hualpén,Marco Antonio Contreras Mella,PC,
+8112,Hualpén,Wanda Riquelme Silva,PPD,
+8112,Hualpén,Rosemarie Aránguiz Pérez,PSC,
+8112,Hualpén,Erika Beltrán Soto,RN,
+8112,Hualpén,Mireya Rodríguez Villa,PPD,
+8112,Hualpén,César Valenzuela Ramírez,REP,
+8112,Hualpén,Miguel Ángel Aravena Rojas,DC,
+8202,Arauco,Roberto Montalba Sáez,IND,
+8202,Arauco,Boris Bustos Martínez,PS,
+8202,Arauco,Grecia Riffo Navarro,IND,RN
+8202,Arauco,Marta Salazar,UDI,
+8202,Arauco,Susana Hernández Espinoza,PPD,
+8202,Arauco,Nicole Friz Rodríguez,IND,PC
+8203,Cañete,Carlos Carvajal Castro,PC,
+8203,Cañete,Miguel Sáez Millar,RN,
+8203,Cañete,Omar Pacheco Urrea,RN,
+8203,Cañete,Gustavo Jara Bertín,PR,
+8203,Cañete,Emilio Silva Valdés,PPD,
+8203,Cañete,José Chávez Rosales,UDI,
+8205,Curanilahue,Sofía Contreras Coronado,RN,
+8205,Curanilahue,Juan Bautista Fonseca Gutiérrez,PPD,
+8205,Curanilahue,Luís Ceballos Benítez,IND,UDI
+8205,Curanilahue,Jorge Ortiz Azócar,PC,
+8205,Curanilahue,Pedro Arnoldo Cuevas Medina,RN,
+8205,Curanilahue,Cristián Rodrigo Medina Leal,REP,
+8206,Los Alamos,Pedro Pavez Aravena,REP,
+8206,Los Alamos,Gustavo Salgado Ormeño,DEM,
+8206,Los Alamos,Gabriel Peña Poblete,IND,RN
+8206,Los Alamos,Héctor Morales Alarcón,IND,UDI
+8206,Los Alamos,Carmen Soubelet González,PS,
+8206,Los Alamos,Pamela Sierra Aguayo,IND,DEM
+8301,Los Angeles,Sr. Daniel Badilla Cofré,RN,
+8301,Los Angeles,Sr. José Reinaldo Bermedo Toro,REP,
+8301,Los Angeles,Sr. Alejandro Cano San Martin,PDG,
+8301,Los Angeles,Sr. Zenón Jorquera Figueroa,IND,
+8301,Los Angeles,Sra. Oriana Offermann Perello,IND,
+8301,Los Angeles,Sra. Paola Ortiz Morales,IND,
+8301,Los Angeles,Sra. Consuelo Constanza Perelló Bastías,UDI,
+8301,Los Angeles,Sr. Víctor Lorenzo Salazar Acuña,DC,
+8301,Los Angeles,Sr. José Salcedo Contreras,IND,
+8301,Los Angeles,Sr. Eduardo Velásquez Lagos,IND,
+8305,Mulchén,Héctor Jara Delgado,IND,UDI
+8305,Mulchén,Isaac Seguel Maldonado,RN,
+8305,Mulchén,Nancy Moraga Reyes,IND,DEM
+8305,Mulchén,Pamela Gutiérrez Calfulaf,IND,PR
+8305,Mulchén,Guido Sanzana Quijada,DC,
+8305,Mulchén,Yerguen Aranguez Soto,REP,
+8309,Quilleco,Jorge Andrés Jure Cares,IND,RN
+8309,Quilleco,Eduardo Antonio,DC,
+8309,Quilleco,David Vielma,IND,PS
+8309,Quilleco,Camilo Díaz,REP,
+8309,Quilleco,Carlos Maldonado,IND,FA
+8309,Quilleco,Guido Sanhueza Sanhueza,DC,
+8312,Tucapel,Felipe Andrés Altamirano Riquelme,IND,
+8312,Tucapel,Patricio Manosalva Henríquez,RN,
+8312,Tucapel,Tania Valeska Villalobos Anabalón,FA,
+8312,Tucapel,Jimena Cares Tobar,DC,
+8312,Tucapel,Juan Ñancupil Soto,RN,
+8312,Tucapel,Luis Godoy Bizama,RN,
+9101,Temuco,Pedro Greve Espinosa,REP,
+9101,Temuco,Claudia Peñailillo Guzmán,RN,
+9101,Temuco,Alejandro Bizama Tiznado,FA,
+9101,Temuco,Estrella Quidel Sobarzo,PSC,
+9101,Temuco,Mario Jorquera Rodríguez,UDI,
+9101,Temuco,Esteban Barriga Rosales,PS,
+9101,Temuco,Juan Necul Trangolao,IND,
+9101,Temuco,Micaela Becker García,IND,RN
+9101,Temuco,Bruno Hauenstein Araya,IND,PPD
+9101,Temuco,Fredy Cartes Valenzuela,RN,
+9106,Galvarino,Ernesto Lincoñir Paillalid,FA,
+9106,Galvarino,Miguel Hernández Saffirio,,
+9106,Galvarino,Sara Huenchupil Díaz,FA,
+9106,Galvarino,José Peña Bahamondes,RN,
+9106,Galvarino,Josué Paredes Madariaga,PS,
+9106,Galvarino,Jorge Rivera Quezada,RN,
+9111,Nueva Imperial,Miguel Andrés Suárez Molina,IND,RN
+9111,Nueva Imperial,Juan Orlando Constanzo Matamala,IND,PL
+9111,Nueva Imperial,Daniel Lincovil Huencho,PPD,
+9111,Nueva Imperial,Manuel Hernan Contreras Muñoz,REP,
+9111,Nueva Imperial,Luis Iván Beltran Neculman,IND,UDI
+9111,Nueva Imperial,José Antonio Catril Pichulman,IND,PR
+9115,Pucón,Claudio Cortez Guarda,RN,
+9115,Pucón,Armin Avilés Arias,IND,UDI
+9115,Pucón,Emilio Ulloa Barra,RN,
+9115,Pucón,Verónica Castillo Ojeda,FA,
+9115,Pucón,Julio Inzunza San Martín,PDG,
+9115,Pucón,Marina Matus Álvarez,REP,
+9116,Saavedra,Cecilia Margot Santibáñez Curifuta,IND,
+9116,Saavedra,Jéssica Paola Ríos Hernández,IND,
+9116,Saavedra,Gioconda Ema Del Pilar Espejo Espejo,RN,
+9116,Saavedra,Cristian Rodrigo Suazo Alarcón,IND,
+9116,Saavedra,Enrri Bañares Alarcón,IND,
+9116,Saavedra,Juan Héctor Pavez Cortés,DC,
+9120,Villarrica,Raúl Ignacio Landini Ebner,IND,
+9120,Villarrica,Katalina Gudenschwager Basso,IND,EVOP
+9120,Villarrica,Sergio Mora Hernández,IND,RN
+9120,Villarrica,Víctor Durán Rivera,,
+9120,Villarrica,Jaime Beltrán Sáez,PPD,
+9120,Villarrica,Hermes Germán Medina Rodríguez,IND,UDI
+9201,Angol,Beatriz Cecilia Sanhueza Araya,IND,
+9201,Angol,Mauricio Jiménez Trincado,RN,
+9201,Angol,Nemer Silva López,DC,
+9201,Angol,Luis Enrique Chamorro Díaz,IND,RN
+9201,Angol,Américo Lantaño Muñoz,IND,UDI
+9201,Angol,Diego Benjamín Alfonso Beltrán Cea,,
+9204,Ercilla,José Quiduleo Cayupán,IND,FRVS
+9204,Ercilla,Pedro San Martín Díaz,RN,
+9204,Ercilla,Álvaro Queulo Castillo,IND,UDI
+9204,Ercilla,Tatiana Muñoz Badilla,IND,RN
+9204,Ercilla,Valesca Vira Medina,IND,PR
+9204,Ercilla,Jorge Devaud Maldonado,PS,
+9210,Traiguén,Rossana Rathgeb Fuentes,RN,
+9210,Traiguén,Roberto Weidmann Ramírez,REP,
+9210,Traiguén,Hugo Fuentes Aguilera,PPD,
+9210,Traiguén,Iván Luengo Castillo,IND,PL
+9210,Traiguén,Alicia Castillo Garcés,PR,
+9210,Traiguén,Elsa Benedetti Acuña,IND,RN
+10101,Puerto Montt,José Segura Díaz,RN,
+10101,Puerto Montt,Verónica Cárdenas Navarro,RN,
+10101,Puerto Montt,Yerco Rodríguez Guichapani,UDI,
+10101,Puerto Montt,Fernando Brinder Álvarez,IND,UDI
+10101,Puerto Montt,Mirta Vega Barría,REP,
+10101,Puerto Montt,Montserrat Muller Sanhueza,REP,
+10101,Puerto Montt,Barbara Álvarez Mendez,PPD,
+10101,Puerto Montt,Barbara Cáceres Martínez,PL,
+10101,Puerto Montt,Sebastián Almonacid Fuica,PS,
+10101,Puerto Montt,Evelyn Chávez Chávez,FA,
+10102,Calbuco,Pedro Yáñez Uribe,RN,
+10102,Calbuco,Antonio Villarroel Mansilla,DC,
+10102,Calbuco,Óscar González Almonacid,PS,
+10102,Calbuco,Claudio Aguilante Velásquez,UDI,
+10102,Calbuco,Juan Mansilla Villarroel,REP,
+10102,Calbuco,Elke Soto Morales,RN,
+10103,Cochamó,Bryan Martínez Tobar,REP,
+10103,Cochamó,René Videla Pérez,IND,RN
+10103,Cochamó,Marcelo Morales Christie,IND,
+10103,Cochamó,Eduardo Velásquez Muñoz,IND,PPD
+10103,Cochamó,Teresa Vidal Bustamante,IND,PR
+10103,Cochamó,Cristina Sánchez Marín,RN,
+10104,Fresia,Yoanna Ovando Nopai,PS,
+10104,Fresia,Carlos Alarcón Alarcón,RN,
+10104,Fresia,Cesar Muñoz Nieto,RN,
+10104,Fresia,Soledad Barría Antilef,IND,DC
+10104,Fresia,José Alvarado Pacheco,REP,
+10104,Fresia,Karin Altamirano Ortega,UDI,
+10106,Los Muermos,Harriet Hernández Rosas,IND,UDI
+10106,Los Muermos,Francisco Guzmán Hernández,IND,UDI
+10106,Los Muermos,Patricio Toledo Álvarez,IND,UDI
+10106,Los Muermos,Javier Muñoz Águila,IND,UDI
+10106,Los Muermos,Juanito España Oyarzo,IND,UDI
+10106,Los Muermos,Julián González Reyes,IND,PPD
+10109,Puerto Varas,Antonio Horn Cruz,RN,
+10109,Puerto Varas,Blanca Bongain Acevedo,REP,
+10109,Puerto Varas,Juan Patricio Godoy Godoy,IND,EVOP
+10109,Puerto Varas,Rodrigo Schnettler Weisser,DC,
+10109,Puerto Varas,Tamara Rammsy Sánchez,IND,PPD
+10109,Puerto Varas,Raúl Monsalves Carrasco,IND,REP
+10201,Castro,Ignacio Álvarez Vera,PS,
+10201,Castro,Héctor Álvarez Vargas,PS,
+10201,Castro,Jorge Bórquez Andrade,UDI,
+10201,Castro,Pablo Barrientos Torres,IND,
+10201,Castro,Yoana Morales Aguilar,IND,
+10201,Castro,Enrique Soto Díaz,IND,
+10205,Dalcahue,Cristián Eduardo Barría Barría,IND,PPD
+10205,Dalcahue,Andrea Javiera Miranda Millapel,FA,
+10205,Dalcahue,Franco Darío Ojeda Ojeda,FA,
+10205,Dalcahue,Leticia del Carmen Trujillo Barrientos,IND,UDI
+10205,Dalcahue,Héctor Jesús Ulloa Contreras,IND,RN
+10205,Dalcahue,Susana Elizabeth Vera Cárcamo,IND,DC
+10206,Puqueldón,Richard Hernández Alvarado,REP,
+10206,Puqueldón,Ana Vargas Alvarado,IND,PS
+10206,Puqueldón,José Vargas Vargas,IND,UDI
+10206,Puqueldón,Juan Nahuel Miranda,IND,PPD
+10206,Puqueldón,Brayan Canio Zúñiga,IND,FRVS
+10206,Puqueldón,Raúl Vásquez Hernández,IND,REP
+10208,Quellón,Natalia Paz Haro Paredes,RN,
+10208,Quellón,Guillermo Alberto Roa Contreras,PPD,
+10208,Quellón,Cristián Sady Hueicha Hueicha,RN,
+10208,Quellón,Francisco Andrés Rubilar Rubilar,PS,
+10208,Quellón,Ana Gloria Parada Ovando,UDI,
+10208,Quellón,José Miguel Miranda Vera,IND,PL
+10209,Quemchi,José Emérito Navarro Bahamonde,IND,UDI
+10209,Quemchi,Rocío Monserrat Barrientos Alvar,RN,
+10209,Quemchi,Karla Galarce Becerra,IND,UDI
+10209,Quemchi,Víctor Andrés Vargas Argel,IND,PS
+10209,Quemchi,Girineldo Gonzalo Bahamonde Navarro,PDG,
+10209,Quemchi,María Cristina Millaray Ampuero Soto,REP,
+10301,Osorno,Miguel Arredondo Orellana,DC,
+10301,Osorno,María Cecilia Ubilla Pérez,IND,REP
+10301,Osorno,Arturo Buschmann Oyarzún,REP,
+10301,Osorno,Javiera Ignacia Cabello Subiabre,RN,
+10301,Osorno,Juan Carlos Velázquez,IND,PR
+10301,Osorno,Natali Elizabeth Guissen Ibarra,IND,PL
+10301,Osorno,Francisco Razazi Kawa,IND,
+10301,Osorno,María Teresa Valderas Navarro,DC,
+10302,Puerto Octay,Peter Carlos Freitag Hoffeins,UDI,
+10302,Puerto Octay,Jeremías Abdón Cárcamo Soto,PR,
+10302,Puerto Octay,José Eleodoro Marcos Igor,IND,
+10302,Puerto Octay,Víctor Hugo Santana Gómez,PPD,
+10302,Puerto Octay,Jeanette Cárcamo Soto,PS,
+10302,Puerto Octay,Juan Luis Añazco Barrientos,DC,
+10303,Purranque,Bastián Loaiza Vega,REP,
+10303,Purranque,Eduardo Winkler Hechenleitner,IND,RN
+10303,Purranque,Ariel Nahuelpán Vera,PS,
+10303,Purranque,Gustavo Barría Montiel,IND,UDI
+10303,Purranque,Gabriel Jeremías Cañete Ríos,DC,
+10303,Purranque,Paulo Paillahueque Díaz,REP,
+10307,San Pablo,Fabián Andrés Cortez Cárcamo,PPD,
+10307,San Pablo,Agustín Santa Cruz Becker,RN,
+10307,San Pablo,Richard Albrecht Bravo,IND,UDI
+10307,San Pablo,Edith Canio Quiniao,PS,
+10307,San Pablo,Miguel Ángel Godoy Noriega,IND,PR
+10307,San Pablo,Claudia Ivonne Pérez González,DC,
+10402,Futaleufú,Jorge Fuentealba Troncoso,IND,REP
+10402,Futaleufú,Anton Silva Reichart,UDI,
+10402,Futaleufú,Fernando Vallejos Cortés,IND,RN
+10402,Futaleufú,Cristina Almarza Espinoza,RN,
+10402,Futaleufú,Yessenia San Martín Vega,IND,DC
+10402,Futaleufú,Javiera Mancilla Marín,IND,FA
+10404,Palena,Ricardo Carrasco Quiroga,REP,
+10404,Palena,Fabio Rosales Carrillo,RN,
+10404,Palena,Patricio Vásquez Delgado,RN,
+10404,Palena,Mauricio Castillo Rivas,IND,RN
+10404,Palena,Mario Galindo Hernández,FA,
+10404,Palena,Nancy González Roa,IND,DC
+11101,Coyhaique,Yohana Hernández Ortega,PNL,
+11101,Coyhaique,Sebastián Vera Ojeda,RN,
+11101,Coyhaique,Felipe León Maldonado,IND,RN
+11101,Coyhaique,Ana María Navarrete,PS,
+11101,Coyhaique,Ricardo Cantín Beyer,IND,PPD
+11101,Coyhaique,Marcela Agüero Muñoz,IND,PC
+11201,Aysén,Gabriel Eduardo Muñoz Abello,RN,
+11201,Aysén,Rosa González Bórquez,DC,
+11201,Aysén,Silvia Inerme Klagges Cristi,UDI,
+11201,Aysén,Alejandro Antonio Soto Vargas,UDI,
+11201,Aysén,Tatiana Carolina Villarroel Arancibia,IND,
+11201,Aysén,Jorge Alejandro Figueroa Jara,PR,
+11202,Cisnes,Cristián Jaramillo Pineda,REP,
+11202,Cisnes,Larry Letcher Mercier,RN,
+11202,Cisnes,Francisco Abarca Arap,IND,DC
+11202,Cisnes,Ximena Arévalo Soto,RN,
+11202,Cisnes,Valeska Corball Vásquez,IND,RN
+11202,Cisnes,Paulina Zapata Cortés,PS,
+11402,Río Ibáñez,Gloria Jaramillo Gallardo,IND,PS
+11402,Río Ibáñez,Fernando Quintul Cea,IND,UDI
+11402,Río Ibáñez,Juan Hernán Saldivia Cea,IND,UDI
+11402,Río Ibáñez,Verónica Estefanía Rojas Avendaño,IND,UDI
+11402,Río Ibáñez,Wilson Aguilar Martel,IND,UDI
+11402,Río Ibáñez,Aner Oyarzún Vidal,PPD,
+12103,Río Verde,Sergio Vilicic Anticevic,IND,REP
+12103,Río Verde,Germán Saldivia Teneb,REP,
+12103,Río Verde,Peter Maclean Muñoz,IND,RN
+12103,Río Verde,Nora Millalonco Lepicheo,REP,
+12103,Río Verde,Soledad Ampuero Cárcamo,REP,
+12103,Río Verde,Evelyn Aburto Quintul,IND,PPD
+12104,San Gregorio,Carlos Reyes Montes de Oca,IND,PS
+12104,San Gregorio,Luis Vásquez Vidal,IND,PS
+12104,San Gregorio,Daniela Hernández Vargas,IND,FA
+12104,San Gregorio,Paulina Delgado Mayorga,IND,FA
+12104,San Gregorio,Mary Anne Andrade Douglas,IND,UDI
+12104,San Gregorio,Vanessa Villarroel Saldivia,IND,UDI
+12201,Cabo de Hornos,Karina Cárcamo Barria,IND,UDI
+12201,Cabo de Hornos,Karina Sandoval Mansilla,IND,RN
+12201,Cabo de Hornos,Carolina Guenel González,IND,RN
+12201,Cabo de Hornos,Pamela Tapia Villarroel,IND,DC
+12201,Cabo de Hornos,Milena Díaz Villarroel,IND,PPD
+12201,Cabo de Hornos,Patricia Almonacid Salas,IND,PS
+13101,Santiago,Juan Mena Echeverría,RN,
+13101,Santiago,Santiago Mekis Arnolds,RN,
+13101,Santiago,María José Ramírez Calquín,RN,
+13101,Santiago,Vicente Martínez Álvarez,REP,
+13101,Santiago,Carolina Prieto Núñez,REP,
+13101,Santiago,Luis Mackenna Irarrázaval,UDI,
+13101,Santiago,Dafne Concha Ferrando,PC,
+13101,Santiago,Camila Davagnino Reyes,PC,
+13101,Santiago,Ana Yáñez Varas,FA,
+13101,Santiago,Claudia Ramírez Martínez,,
+13103,Cerro Navia,Zaida Inostroza Valenzuela,PC,
+13103,Cerro Navia,Mario Ferrada Leiva,PC,
+13103,Cerro Navia,Sebastián Caiceo Bacon,FA,
+13103,Cerro Navia,David Urbina Huerta,IND,FA
+13103,Cerro Navia,Danae Vera Calderón,RN,
+13103,Cerro Navia,Frank Lobos Acuña,IND,RN
+13103,Cerro Navia,Israel Alberti Garrido,PS,
+13103,Cerro Navia,Luis Beltrán Manríquez,REP,
+13104,Conchalí,Paula Pérez Espinoza,PC,
+13104,Conchalí,Hernán Corona Sánchez,UDI,
+13104,Conchalí,Patricia Molina Molina,DC,
+13104,Conchalí,Lissette Ponce Palacios,PPD,
+13104,Conchalí,Martín Muñoz Olivares,REP,
+13104,Conchalí,Krishna Narváez Espinoza,IND,REP
+13104,Conchalí,Miguel Astudillo Cáceres,RN,
+13104,Conchalí,Marjorie Melo Valenzuela,PH,
+13105,El Bosque,Simón Melo Contreras,PS,
+13105,El Bosque,Lorena Downey Belmar,PS,
+13105,El Bosque,Nicol Sepúlveda Hernández,PS,
+13105,El Bosque,José Miguel Laiño González,PC,
+13105,El Bosque,Carlos Contreras Muñoz,RN,
+13105,El Bosque,Rafael Valenzuela Pérez,REP,
+13105,El Bosque,Rosa Peralta Valenzuela,REP,
+13105,El Bosque,Patricia Arriagada Núñez,UDI,
+13106,Estación Central,Francisco Rodríguez Garrido,REP,
+13106,Estación Central,Eduardo Rojas Peña,REP,
+13106,Estación Central,Alejandra Sepúlveda Torres,RN,
+13106,Estación Central,Evelyn Pino Retamal,UDI,
+13106,Estación Central,Angélica Cid Venegas,PS,
+13106,Estación Central,María Pacheco Romero,PC,
+13106,Estación Central,Juan Araos Vásquez,FA,
+13106,Estación Central,Victoria Herrera Pacheco,IND,FA
+13107,Huechuraba,Jorge Arancibia Labraña,,
+13107,Huechuraba,Bárbara Plaza Escobar,PC,
+13107,Huechuraba,Humberto Allendes Olivares,EVOP,
+13107,Huechuraba,Fernando Pérez Navarro,RN,
+13107,Huechuraba,Genaro Román Zamorano,PPD,
+13107,Huechuraba,Javiera Jiménez Palomo,PS,
+13107,Huechuraba,Fresia Hernández Bravo,FA,
+13107,Huechuraba,Elisa Kaelin Tello,IND,PL
+13109,La Cisterna,Gonzalo Aguayo Gajardo,RN,
+13109,La Cisterna,Maritza Salas Vega,IND,RN
+13109,La Cisterna,César Antillanca Urrutia,REP,
+13109,La Cisterna,Alejandro Urrutia Jorquera,PR,
+13109,La Cisterna,Orlando Morales Becerra,PPD,
+13109,La Cisterna,Iván Borcoski González,PS,
+13109,La Cisterna,Mónica Quezada González,PC,
+13109,La Cisterna,Carola Espíndola Castro,FA,
+13110,La Florida,Felipe Mancilla Mejías,RN,
+13110,La Florida,Renata Santander Ramírez,RN,
+13110,La Florida,Leticia Lagos Vidal,RN,
+13110,La Florida,Hugo Herrera Baeza,RN,
+13110,La Florida,Alejandra Parra Galasso,UDI,
+13110,La Florida,Martina Díaz Carrasco,REP,
+13110,La Florida,José Seves Rojas,PC,
+13110,La Florida,Victoria Oyarzún Carvajal,PC,
+13110,La Florida,Lia Gálvez Fuentes,FA,
+13110,La Florida,Reinaldo Rosales Méndez,PPD,
+13111,La Granja,María de la Jara Frias,RN,
+13111,La Granja,Tamara Osorio Peralta,REP,
+13111,La Granja,Nancy Nicul Loncoleo,,
+13111,La Granja,Juan Valdés Valdés,PS,
+13111,La Granja,Bernardita Aguirre Cabezas,PS,
+13111,La Granja,Sergio Urbina Núñez,DC,
+13111,La Granja,Ximena Palacios Orellana,FA,
+13111,La Granja,Guillermo Moreno Barrios,PL,
+13112,La Pintana,Isaac Núñez Sepúlveda,REP,
+13112,La Pintana,Sara Guerrero Martínez,RN,
+13112,La Pintana,Marcela Poveda Morales,DC,
+13112,La Pintana,René Díaz Jorquera,PR,
+13112,La Pintana,Iván López Bilbao,PS,
+13112,La Pintana,Stephany Hurtado Panes,,
+13112,La Pintana,Roberto Jaramillo Carreño,PH,
+13112,La Pintana,Waleska Salas Núñez,PC,
+13113,La Reina,Manuel José Covarrubias Cerda,UDI,
+13113,La Reina,Ursus Trotter Lecaros,UDI,
+13113,La Reina,Luis Acevedo Sánchez,IND,UDI
+13113,La Reina,Rodolfo del Real Mihovilovic,RN,
+13113,La Reina,Cristián del Canto Quiroga,PS,
+13113,La Reina,Fernando Encina Waissbluth,FA,
+13113,La Reina,Mauricio Martin Hartwig,REP,
+13113,La Reina,Lisette Gautier García,REP,
+13114,Las Condes,Catalina Ugarte Millán,REP,
+13114,Las Condes,Luis Hadad Acevedo,RN,
+13114,Las Condes,Nayati Mahmoud Contreras,FA,
+13114,Las Condes,Guillermo Ureta Larraín,UDI,
+13114,Las Condes,Manuel Melero Abaroa,IND,UDI
+13114,Las Condes,Pamela Hodar Alba,REP,
+13114,Las Condes,Francesca Gorrini Tesser,RN,
+13114,Las Condes,Cristóbal de la Maza López,REP,
+13114,Las Condes,Richard Kouyoumdjian Inglis,IND,RN
+13114,Las Condes,Leonardo Prat Fernández,REP,
+13115,Lo Barnechea,Benjamín Errázuriz Palacios,REP,
+13115,Lo Barnechea,Francisco Madrid Vera,IND,AH
+13115,Lo Barnechea,Paulette Guiloff Hes,EVOP,
+13115,Lo Barnechea,Pablo Errázuriz de la Maza,IND,UDI
+13115,Lo Barnechea,Juan Chomali Kattan,RN,
+13115,Lo Barnechea,Michael Comber Vial,RN,
+13115,Lo Barnechea,Carmen Mc Intyre Astorga,REP,
+13115,Lo Barnechea,Juan Pablo Parada Da Fonseca,IND,RN
+13116,Lo Espejo,Carolina Sagredo Ugarte,PC,
+13116,Lo Espejo,Elizabeth Henríquez Leiva,PC,
+13116,Lo Espejo,Francisca Ganga Zúñiga,IND,PC
+13116,Lo Espejo,Javiera López Layana,FA,
+13116,Lo Espejo,Cecilia Benavides León,UDI,
+13116,Lo Espejo,Miguel Cerda Lucero,FRVS,
+13116,Lo Espejo,Carlo Acosta de la Fuente,RN,
+13116,Lo Espejo,Lorena Galleguillos Oliva,IND,PS
+13117,Lo Prado,Santiago Guerra Sepúlveda,PC,
+13117,Lo Prado,Paola Sandoval Sepulveda,FA,
+13117,Lo Prado,Braulio Alexis Camilo Díaz,IND,PS
+13117,Lo Prado,Marco Orellana Barra,PPD,
+13117,Lo Prado,Diego Pérez Cabrera,IND,PPD
+13117,Lo Prado,Miguel Antonio Rojas Villarroel,PDG,
+13117,Lo Prado,Juan Labra Sanhueza,RN,
+13117,Lo Prado,Cesia Bianca Riccio Cuba,REP,
+13118,Macul,María Olga Gómez Araya,REP,
+13118,Macul,Tito Sergio Puyol Carreño,IND,REP
+13118,Macul,Cristián Aguiló Armstrong,RN,
+13118,Macul,Ximena Zuleta Dinamarca,DC,
+13118,Macul,Margarita Figueroa Huenutripai,PC,
+13118,Macul,Michael Urra Depaulo,FA,
+13118,Macul,Jaime López Larraín,FRVS,
+13118,Macul,Soledad Pérez Peña,,
+13119,Maipú,Ka Quiroz Viveros,FA,
+13119,Maipú,Nicolas Carrancio Fuentes,FA,
+13119,Maipú,Bladymir Muñoz Acevedo,FA,
+13119,Maipú,Felipe Farías López,IND,FA
+13119,Maipú,Ariel Ramos Stocker,PC,
+13119,Maipú,Graciela Arochas Felber,DC,
+13119,Maipú,Edison Aguilera Salazar,REP,
+13119,Maipú,Karen Garrido Neira,REP,
+13119,Maipú,Juan Carlos Prado Chacón,RN,
+13119,Maipú,Horacio Saavedra Núñez,UDI,
+13120,Ñuñoa,Carlos Vega Cifuentes,REP,
+13120,Ñuñoa,María Ximena Aros Espinoza,REP,
+13120,Ñuñoa,Nicolás Saldivia Niklitschek,UDI,
+13120,Ñuñoa,Guido Benavides Araneda,RN,
+13120,Ñuñoa,Daniela Bonvallet Setti,RN,
+13120,Ñuñoa,Verónica Chávez Gutiérrez,FA,
+13120,Ñuñoa,Andrés Argandoña Besoaín,FA,
+13120,Ñuñoa,Alejandra Valle Salinas,PC,
+13120,Ñuñoa,Mireya Del Río Barañao,PC,
+13120,Ñuñoa,Maite Descouvieres Vargas,PS,
+13123,Providencia,María Eugenia Pino García,FA,
+13123,Providencia,Cristóbal Lagos González,FA,
+13123,Providencia,Isabel Labbé Martínez,UDI,
+13123,Providencia,María Carolina Plaza Guzmán,IND,UDI
+13123,Providencia,Valentina Alarcón Chávez,EVOP,
+13123,Providencia,María Fernanda Maquieira Borgoño,RN,
+13123,Providencia,Mauricio Labbé Barría,RN,
+13123,Providencia,María Antonieta Saa Díaz,PPD,
+13123,Providencia,Rodrigo Valenzuela Báez,REP,
+13123,Providencia,Solange Wolleter Dávila,REP,
+13124,Pudahuel,Cinthya Muñoz Escanilla,FA,
+13124,Pudahuel,Sandy Muñoz Poblete,IND,
+13124,Pudahuel,Javiera Soto Fuentes,IND,PH
+13124,Pudahuel,Carolina Seguel Hidalgo,PC,
+13124,Pudahuel,Johnny Carrasco Cerda,PS,
+13124,Pudahuel,Alda Magaña Leiva,PS,
+13124,Pudahuel,Manuel Ibarra Mondaca,IND,PPD
+13124,Pudahuel,Cristián Mallea Ortega,RN,
+13124,Pudahuel,Cristián Ballesteros Canales,REP,
+13124,Pudahuel,Ignacio Pérez Rojas,REP,
+13125,Quilicura,Daniela San Martin Pizarro,IND,
+13125,Quilicura,Claudio Sáez Belmar,RN,
+13125,Quilicura,Mario Muñoz Chacón,REP,
+13125,Quilicura,Nicolás Quiroz Venegas,,
+13125,Quilicura,Leslie Pérez Jiménez,PDG,
+13125,Quilicura,Gonzalo López Pizarro,PH,
+13125,Quilicura,Alexandra Arancibia Olea,PL,
+13125,Quilicura,Danae García Ibarra,IND,FA
+13125,Quilicura,Daniela Cuevas Fuentes,PC,
+13125,Quilicura,Leonardo Bahamondes,PPD,
+13126,Quinta Normal,Valentina Tapia Escobar,FA,
+13126,Quinta Normal,Javier Robles Bernal,FA,
+13126,Quinta Normal,Yohanna Cáceres Lloncon,PS,
+13126,Quinta Normal,Antonieta Flores Miranda,PS,
+13126,Quinta Normal,Nicolás Jaramillo Méndez,UDI,
+13126,Quinta Normal,Carla Salazar Tapia,UDI,
+13126,Quinta Normal,Hilda Landeros Gallardo,RN,
+13126,Quinta Normal,Alex Muñoz Viscarra,REP,
+13127,Recoleta,Marta Valera Aranda,REP,
+13127,Recoleta,Silvana Flores Cruz,DEM,
+13127,Recoleta,Marcel Rosse Venegas,RN,
+13127,Recoleta,Alejandra Muñoz Díaz,UDI,
+13127,Recoleta,Karen Garrido Ganga,PC,
+13127,Recoleta,Joceline Parra Delgadillo,PC,
+13127,Recoleta,Cristian Weibel Avendaño,PC,
+13127,Recoleta,Camila Henríquez Lara,PS,
+13129,San Joaquín,Carolina Calderón Montecinos,UDI,
+13129,San Joaquín,Ingrid Feliú Jarques,REP,
+13129,San Joaquín,Eduardo Villalobos Flores,PS,
+13129,San Joaquín,Tiare Hernández Nieto,PS,
+13129,San Joaquín,Patricia Leiva Martínez,FRVS,
+13129,San Joaquín,Jozo Vukelic Arancibia,PR,
+13129,San Joaquín,Carlos Núñez Villarroel,IND,FA
+13129,San Joaquín,Montserrat Muñoz Gárate,PC,
+13130,San Miguel,Eva Merino Garcés,REP,
+13130,San Miguel,Claudio Escobar Oyarzún,IND,
+13130,San Miguel,Gabriel Zúñiga Aravena,PS,
+13130,San Miguel,Felipe Guevara Stephens,RN,
+13130,San Miguel,Viviana Llambias Miranda,FA,
+13130,San Miguel,Claudia Rojas Miranda,UDI,
+13130,San Miguel,Carla Santana Bustamante,PC,
+13130,San Miguel,Luis Sanhueza Bravo,RN,
+13131,San Ramón,Cristóbal Escobar Salinas,RN,
+13131,San Ramón,Mario Alarcón León,REP,
+13131,San Ramón,Maricel Araya Peñaloza,IND,DC
+13131,San Ramón,Fidel Contreras Céspedes,PPD,
+13131,San Ramón,Claudio Tapia Díaz,,
+13131,San Ramón,Fidel Castro Solís,PH,
+13131,San Ramón,Estefany Ñanculef Beltrán,IND,FA
+13131,San Ramón,Jacqueline Sandoval Rozas,PC,
+13132,Vitacura,Paula Domínguez Risopatrón,EVOP,
+13132,Vitacura,Felipe Morandé Lavín,EVOP,
+13132,Vitacura,Ignacio Hue Wielandt,IND,UDI
+13132,Vitacura,Catalina Recordon Martín,RN,
+13132,Vitacura,Carlos Cruz-Coke Carvallo,RN,
+13132,Vitacura,Verónica del Real Cardoen,REP,
+13132,Vitacura,Catalina Vera Atria,REP,
+13132,Vitacura,Joaquín Jerez Salvo,REP,
+13202,Pirque,Sergio Ulloa Galdames,PC,
+13202,Pirque,Betzabe Muñoz Herrera,PR,
+13202,Pirque,Claudio Arredondo Medina,PPD,
+13202,Pirque,Luis Batalle Pedreros,PS,
+13202,Pirque,Leopoldo Pérez Lahsen,RN,
+13202,Pirque,Viviana Petric Meneses,REP,
+13301,Colina,Carlos Andrews Cruz,REP,
+13301,Colina,Federico Koch Valenzuela,FA,
+13301,Colina,Angélica Antiman Palman,UDI,
+13301,Colina,Gonzalo Torres Ferrari,RN,
+13301,Colina,Lorena Rojas Mendoza,RN,
+13301,Colina,Rafael Goni del Río,RN,
+13301,Colina,Orlando Melo Inostroza,PS,
+13301,Colina,Soledad Vial Cummins,REP,
+13303,Tiltil,Katherine Migliardi Jiménez,IND,REP
+13303,Tiltil,Eva Vargas Aburto,UDI,
+13303,Tiltil,Nelda Gil Gómez,FA,
+13303,Tiltil,Elvio Santana González,PC,
+13303,Tiltil,Exequiel Leiva Sepúlveda,IND,RN
+13303,Tiltil,Guillermo Campos Hidalgo,PPD,
+13401,San Bernardo,Carolina Fuentealba Aguilar,REP,
+13401,San Bernardo,María Núñez García,REP,
+13401,San Bernardo,Juan Rivera Herrera,REP,
+13401,San Bernardo,Marcela Cristina Novoa Sandoval,RN,
+13401,San Bernardo,Mariela Andrea Araya Cuevas,UDI,
+13401,San Bernardo,Karina Soledad Leyton Espinoza,PS,
+13401,San Bernardo,Romina Andrea Baeza Illanes,FA,
+13401,San Bernardo,Leonel Bernardo Navarro Ormeño,PR,
+13401,San Bernardo,Jaime López Muñoz,,
+13401,San Bernardo,Cristina Andrea Cofré Guerrero,PC,
+13402,Buin,Manuel Sánchez Guajardo,RN,
+13402,Buin,Rodrigo Etcheberry Duhalde,UDI,
+13402,Buin,Pedro Fuentes Hidalgo,IND,UDI
+13402,Buin,Alejandro Baudrand Ossandón,REP,
+13402,Buin,Patricio Silva González,PPD,
+13402,Buin,Diego Calderón Gajardo,DC,
+13402,Buin,Julio Lobos Calderón,FRVS,
+13402,Buin,Tamara Aguilera Cartagena,PC,
+13404,Paine,Esteban Calderón Salas,REP,
+13404,Paine,Claudia Ahumada Arias,UDI,
+13404,Paine,María Francisca Rubio Maturana,REP,
+13404,Paine,Cecilia Altamirano Vivanco,IND,UDI
+13404,Paine,Marco San Martín Zdrazil,PS,
+13404,Paine,Fernanda González Vivanco,IND,UDI
+13501,Melipilla,José Miguel Bolados Correa,REP,
+13501,Melipilla,Nicolás Martínez Urizar,PS,
+13501,Melipilla,Pamela Acuña Armijo,RN,
+13501,Melipilla,Víctor Loyola Valladares,IND,FRVS
+13501,Melipilla,Martín Salazar González,IND,UDI
+13501,Melipilla,Mario Carmona Rojas,IND,UDI
+13501,Melipilla,José Luis Cabión Dianta,FA,
+13501,Melipilla,Paola Palacios Núñez,FA,
+13602,El Monte,Genaro Morales,PR,
+13602,El Monte,Osvaldo Azócar,PC,
+13602,El Monte,Jorge Bahamonde,DC,
+13602,El Monte,Isabel Vidal,UDI,
+13602,El Monte,Juan Tello,RN,
+13602,El Monte,Beatriz Theiler,REP,
+14101,Valdivia,Renato Chavarria Gutiérrez,REP,
+14101,Valdivia,Lucio Sanhueza Hardessen,PS,
+14101,Valdivia,Cristóbal Rosas Laborde,FA,
+14101,Valdivia,Rafael Foradori Peralta,RN,
+14101,Valdivia,Vicky Carrasco Silva,IND,REP
+14101,Valdivia,Luis Contreras Rojas,FA,
+14101,Valdivia,Marco Santana Arias,IND,RN
+14101,Valdivia,Gladys Jaramillo Cáceres,PS,
+14104,Los Lagos,Marco Antonio Saavedra Carrasco,DC,
+14104,Los Lagos,Alejandra Rachel Martínez Fuentes,PC,
+14104,Los Lagos,Parmenia Elena Aburto Aburto,RN,
+14104,Los Lagos,Carlos Roberto Carrillo Contreras,,
+14104,Los Lagos,Javier Ignacio Santibáñez Báez,PS,
+14104,Los Lagos,Alexis Saldias Moraga,UDI,
+14107,Paillaco,José Aravena,PC,
+14107,Paillaco,Fabiola Soto,PC,
+14107,Paillaco,Fernando Álvarez,IND,
+14107,Paillaco,Orlando Castro,RN,
+14107,Paillaco,Raúl Cortez,IND,
+14107,Paillaco,Ruth Castillo,DC,
+14108,Panguipulli,Cristián Godoy Vera,REP,
+14108,Panguipulli,Ariel Vega Cofré,PR,
+14108,Panguipulli,Richard Astroza Guajardo,RN,
+14108,Panguipulli,Carlos Durán Romero,RN,
+14108,Panguipulli,Mario Aburto Ulloa,UDI,
+14108,Panguipulli,Patricia Cariman Bustos,PS,
+15201,Putre,Marisol Huanca Bernabé,PH,
+15201,Putre,Marianella Huanca Tapia,IND,UDI
+15201,Putre,Armando Huanca Limari,IND,UDI
+15201,Putre,Justo Blas Huayllas,IND,RN
+15201,Putre,Juan Mamani Churata,IND,DEM
+15201,Putre,Herman Gutiérrez Coloma,IND,PPD
+15202,General Lagos,Delfín Zarzuri Condori,RN,
+15202,General Lagos,Alfonso Flores Chura,IND,RN
+15202,General Lagos,Jorge Flores Valdés,PDG,
+15202,General Lagos,Patricio Flores Blas,DC,
+15202,General Lagos,Carmen Surco Chura,IND,PPD
+15202,General Lagos,Richard Villanueva Huaylla,IND,REP
+16101,Chillán,Raúl Franulic Horta,REP,
+16101,Chillán,Rodrigo Ramírez Soto,UDI,
+16101,Chillán,Iván Badilla Lucio,IND,UDI
+16101,Chillán,Debora Fernández Durán,PSC,
+16101,Chillán,Carolina Chávez Echeverría,RN,
+16101,Chillán,Yerson Soto Venegas,PR,
+16101,Chillán,Brígida Hormazábal Gaete,PS,
+16101,Chillán,Yanina Contreras Mendoza,IND,PPD
+16101,Chillán,Cristián Jara Garrido,,
+16101,Chillán,Catalina Sandoval Jarpa,REP,
+16102,Bulnes,Ingrid Riquelme Lagos,,
+16102,Bulnes,Nicolás Oñate Monsalve,,
+16102,Bulnes,Ricardo Pavez Pinilla,,
+16102,Bulnes,Nelson Campos Gutiérrez,,
+16102,Bulnes,Gina Hidalgo Cancino,,
+16102,Bulnes,Mireya Lorca Morales,,
+16106,Pinto,José Miguel Carrasco Argomedo,REP,
+16106,Pinto,Marcelo Antonio Gutiérrez Vera,UDI,
+16106,Pinto,María José Chávez Cuevas,RN,
+16106,Pinto,Manuel Guzmán Bastías,UDI,
+16106,Pinto,Luis Galdames Toledo,REP,
+16106,Pinto,René Cárdenas Bravo,IND,UDI
+16107,Quillón,Esteban Bernardo Villegas Aguilera,RN,
+16107,Quillón,Daniel Monsalves Nuñez,REP,
+16107,Quillón,Gabriel Navarrete Anabalón,IND,DEM
+16107,Quillón,Pablo Bianchi Irigoyen,REP,
+16107,Quillón,Juan Fuentealba Salazar,DC,
+16107,Quillón,Cecilia Jeno Bastidas,IND,DEM
+16203,Coelemu,Gonzalo Llanos Romero,,
+16203,Coelemu,Nancy Parra Parra,,
+16203,Coelemu,Miguel Novoa Alarcón,,
+16203,Coelemu,Luis Hernández Montencino,,
+16203,Coelemu,Rosa Gatica Chávez,,
+16203,Coelemu,Carmen Gutiérrez González,,
+16207,Treguaco,Claudia Parra Bello,,
+16207,Treguaco,Rolando Agurto Acuña,,
+16207,Treguaco,Gonzalo Constanzo Monsalve,,
+16207,Treguaco,Samuel Montecinos Zapata,,
+16207,Treguaco,Luis Monsalve Valenzuela,,
+16207,Treguaco,Camila Flores Muñoz,,
+16304,San Fabián,Evelyn Troncoso Sepúlveda,UDI,
+16304,San Fabián,Maximiliano Quiñones Ceballos,PPD,
+16304,San Fabián,Jaime Meriño Constanzo,DC,
+16304,San Fabián,Samuel Muñoz Muñoz,IND,PR
+16304,San Fabián,Carlos Orellana Orellana,PPD,
+16304,San Fabián,César Palavecino Morales,IND,RN
+16305,San Nicolás,Catalina Guzmán Simpfendorfer,RN,
+16305,San Nicolás,Luis Sáez Gallegos,RN,
+16305,San Nicolás,Jaime Bustos Espinoza,IND,PS
+16305,San Nicolás,Julio Canales Toro,DC,
+16305,San Nicolás,Nicolás Olave Álvarez,UDI,
+16305,San Nicolás,Patricio Avendaño Medina,FA,

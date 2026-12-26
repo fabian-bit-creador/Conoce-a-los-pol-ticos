@@ -1,0 +1,51 @@
+circunscripcion,region_id,region,nombre,pacto,partido,cupo,desde,hasta,votos,porcentaje
+1,15,Arica y Parinacota,Enrique Lee,Chile Grande y Unido,IND,DEM,2026,2034,35718,26.37
+1,15,Arica y Parinacota,Vlado Mirosevic,Unidad por Chile,PL,,2026,2034,34119,25.19
+2,1,Tarapacá,Renzo Trisotti,Cambio por Chile,REP,,2026,2034,51156,27.9
+2,1,Tarapacá,Danisa Astudillo,Unidad por Chile,PS,,2026,2034,32514,17.73
+3,2,Antofagasta,Esteban Velásquez,"Verdes, Regionalistas y Humanistas",FRVS,,2022,2030,,
+3,2,Antofagasta,Pedro Araya,Unidad por Chile,IND,PPD,2022,2030,,
+3,2,Antofagasta,Paulina Núñez,Chile Grande y Unido,RN,,2022,2030,,
+4,3,Atacama,Daniella Cicardini,Unidad por Chile,PS,,2026,2034,66300,36.17
+4,3,Atacama,Yasna Provoste,Unidad por Chile,DC,,2026,2034,30785,16.8
+5,4,Coquimbo,Matías Walker,Chile Grande y Unido,DEM,,2022,2030,,
+5,4,Coquimbo,Sergio Gahona,Chile Grande y Unido,UDI,,2022,2030,,
+5,4,Coquimbo,Daniel Núñez,Unidad por Chile,PC,,2022,2030,,
+6,5,Valparaíso,Karol Cariola,Unidad por Chile,PC,,2026,2034,171730,14.64
+6,5,Valparaíso,Diego Ibáñez,Unidad por Chile,FA,,2026,2034,112886,9.62
+6,5,Valparaíso,Andrés Longton,Chile Grande y Unido,RN,,2026,2034,168679,14.38
+6,5,Valparaíso,Camila Flores,Chile Grande y Unido,RN,,2026,2034,87994,7.5
+6,5,Valparaíso,Arturo Squella,Cambio por Chile,REP,,2026,2034,115727,9.86
+7,13,Metropolitana,Manuel Ossandón,Chile Grande y Unido,RN,,2022,2030,,
+7,13,Metropolitana,Luciano Cruz-Coke,Chile Grande y Unido,EVOP,,2022,2030,,
+7,13,Metropolitana,Fabiola Campillai,Independiente,IND,,2022,2030,,
+7,13,Metropolitana,Rojo Edwards,Cambio por Chile,IND,PSC,2022,2030,,
+7,13,Metropolitana,Claudia Pascual,Unidad por Chile,PC,,2022,2030,,
+8,6,O'Higgins,Alejandra Sepúlveda,"Verdes, Regionalistas y Humanistas",IND,FRVS,2022,2030,,
+8,6,O'Higgins,Javier Macaya,Chile Grande y Unido,UDI,,2022,2030,,
+8,6,O'Higgins,Juan Castro,Unidad por Chile,PS,,2022,2030,,
+9,7,Maule,Cristián Vial,Cambio por Chile,REP,,2026,2034,137620,19.57
+9,7,Maule,Ignacio Urrutia,Cambio por Chile,REP,,2026,2034,32314,4.6
+9,7,Maule,Paulina Vodanovic,Unidad por Chile,PS,,2026,2034,56824,8.08
+9,7,Maule,Beatriz Sánchez,Unidad por Chile,FA,,2026,2034,38118,5.42
+9,7,Maule,Andrea Balladares,Chile Grande y Unido,RN,,2026,2034,35707,5.08
+16,16,Ñuble,Loreto Carvajal,Unidad por Chile,PPD,,2022,2030,,
+16,16,Ñuble,Gustavo Sanhueza,Chile Grande y Unido,UDI,,2022,2030,,
+10,8,Biobío,Sebastián Keitel,Chile Grande y Unido,IND,EVOP,2022,2030,,
+10,8,Biobío,Enrique Van Rysselberghe,Chile Grande y Unido,UDI,,2022,2030,,
+10,8,Biobío,Gastón Saavedra,Unidad por Chile,PS,,2022,2030,,
+11,9,La Araucanía,Rodolfo Carter,Cambio por Chile,REP,,2026,2034,95019,14.51
+11,9,La Araucanía,Vanessa Kaiser,Cambio por Chile,PNL,,2026,2034,58326,8.91
+11,9,La Araucanía,Francisco Huenchumilla,Unidad por Chile,DC,,2026,2034,56297,8.6
+11,9,La Araucanía,Ricardo Célis,Unidad por Chile,IND,PPD,2026,2034,40230,6.14
+11,9,La Araucanía,Miguel Becker,Chile Grande y Unido,RN,,2026,2034,48641,7.43
+12,14,Los Ríos,Alfonso De Urresti,Unidad por Chile,PS,,2022,2030,,
+12,14,Los Ríos,Iván Flores,Unidad por Chile,DC,,2022,2030,,
+12,14,Los Ríos,María Gatica,Chile Grande y Unido,RN,,2022,2030,,
+13,10,Los Lagos,Iván Moreira,Chile Grande y Unido,UDI,,2022,2030,,
+13,10,Los Lagos,Carlos Kuschel,Chile Grande y Unido,RN,,2022,2030,,
+13,10,Los Lagos,Fidel Espinoza,Unidad por Chile,PS,,2022,2030,,
+14,11,Aysén,Miguel Calisto,"Verdes, Regionalistas y Humanistas",IND,FRVS,2026,2034,20093,31.97
+14,11,Aysén,Ximena Órdenes,Unidad por Chile,IND,PPD,2026,2034,9706,15.45
+15,12,Magallanes,Karim Bianchi,Independiente,IND,,2022,2030,,
+15,12,Magallanes,Alejandro Kusanovic,Cambio por Chile,IND,PSC,2022,2030,,

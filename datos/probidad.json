@@ -1,0 +1,270 @@
+{
+ "corte": "2026-12-26",
+ "casos": [
+  {
+   "n": "Miguel Ángel Calisto",
+   "cargo": "Senador por Aysén",
+   "ref": "senador",
+   "idr": "miguel-calisto",
+   "tipo": "Desafuero",
+   "e": "curso",
+   "d": "La Corte de Apelaciones de Puerto Montt aprobó su desafuero el 6 de octubre de 2026 para que se le pueda investigar por un presunto fraude al fisco. Apeló a la Corte Suprema, que aún no resuelve. Declara ser inocente.",
+   "que": "El desafuero permite seguir la causa. No es una condena.",
+   "fecha": "2026-11-26",
+   "f": [
+    [
+     "BioBioChile",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/10/06/corte-confirma-desafuero-de-senador-calisto-por-fraude-al-fisco.shtml"
+    ],
+    [
+     "Emol",
+     "https://www.emol.com/noticias/Nacional/2026/10/06/1213425/calisto-apelara-desafuero-fraude.html"
+    ],
+    [
+     "Atacama Noticias",
+     "https://www.atacamanoticias.cl/2026/11/26/la-jugada-del-senador-calisto-que-dilata-la-revision-de-su-desafuero-12-ministros-quedan-fuera/"
+    ]
+   ]
+  },
+  {
+   "n": "Jaime Bassa",
+   "cargo": "Diputado por el distrito 7",
+   "ref": "diputado",
+   "idr": 1189,
+   "tipo": "Solicitud de desafuero",
+   "e": "curso",
+   "d": "La Corte de Apelaciones de Valparaíso admitió a trámite, en noviembre de 2026, la solicitud de desafuero del senador Javier Macaya, que lo acusa de injurias. Falta que la corte decida.",
+   "que": "Es una querella entre particulares por dichos públicos. Admitir a trámite no es dar la razón.",
+   "fecha": "2026-11-21",
+   "f": [
+    [
+     "Emol",
+     "https://www.emol.com/noticias/Nacional/2026/11/21/1217770/bassa-macaya-desafuero-granjas-bots.html"
+    ],
+    [
+     "Nuevo Poder",
+     "https://www.nuevopoder.cl/corte-admite-a-tramite-solicitud-de-desafuero-contra-j-bassa-por-querella-de-javier-macaya/"
+    ]
+   ]
+  },
+  {
+   "n": "Daniel Manouchehri",
+   "cargo": "Diputado por el distrito 5",
+   "ref": "diputado",
+   "idr": 1142,
+   "tipo": "Solicitud de desafuero",
+   "e": "favor",
+   "d": "La Corte de Apelaciones de Valparaíso rechazó el 25 de junio de 2026 la solicitud de desafuero en su contra, presentada tras llamar «corrupto» a un senador.",
+   "que": "El desafuero se rechazó y mantiene su fuero.",
+   "fecha": "2026-06-25",
+   "f": [
+    [
+     "El Mostrador",
+     "https://www.elmostrador.cl/noticias/pais/2026/06/25/corte-de-apelaciones-rechaza-desafuero-del-diputado-daniel-manouchehri/"
+    ]
+   ]
+  },
+  {
+   "n": "Fernando Rabat",
+   "cargo": "Ministro de Justicia",
+   "tipo": "Acusación constitucional",
+   "e": "favor",
+   "d": "La Cámara rechazó el 30 de noviembre de 2026 la acusación constitucional en su contra, motivada por la rebaja de condenas a personas sentenciadas por delitos graves. Hubo 75 votos a favor, 69 en contra y 9 abstenciones.",
+   "que": "La acusación no reunió los votos necesarios y sigue en el cargo.",
+   "fecha": "2026-11-30",
+   "vot": 91765,
+   "f": [
+    [
+     "Pura Noticia",
+     "https://puranoticia.pnt.cl/nacional/gobierno-de-kast-logro-alinear-a-su-sector-y-camara-de-diputados-rechaza"
+    ],
+    [
+     "Meganoticias",
+     "https://www.meganoticias.cl/nacional/537697-kast-rechazo-acusacion-constitucional-ministro-fernando-rabat-critica-tiempo-debate-camara-diputados-1-12-2026.html"
+    ]
+   ]
+  },
+  {
+   "n": "Camilo Benavente",
+   "cargo": "Alcalde de Chillán",
+   "ref": "comuna",
+   "idr": 16101,
+   "tipo": "Formalización",
+   "e": "curso",
+   "d": "Fue formalizado en octubre de 2026 por presunto fraude al fisco en la compra de la Medialuna. Después, la Corte de Apelaciones de Chillán lo dejó sin medidas cautelares, en fallo unánime.",
+   "que": "La investigación sigue abierta. Formalizar es comunicar que se investiga.",
+   "fecha": "2026-10-19",
+   "f": [
+    [
+     "Diario Concepción",
+     "https://www.diarioconcepcion.cl/ciudad/2026/10/19/alcalde-chillan-fraude-fisco-medialuna.html"
+    ],
+    [
+     "Diario Constitucional",
+     "https://www.diarioconstitucional.cl/judicial/corte-de-chillan-deja-sin-medidas-cautelares-a-alcalde-imputado-por-fraude-al-fisco-en-compra-de"
+    ]
+   ]
+  },
+  {
+   "n": "Luis Reyes",
+   "cargo": "Exalcalde de Río Bueno",
+   "ref": "comuna",
+   "idr": 14204,
+   "tipo": "Formalización",
+   "e": "curso",
+   "d": "Fue formalizado en octubre de 2026 por presunto cohecho agravado y lavado de activos, y quedó en prisión preventiva. El concejo aprobó su renuncia en noviembre.",
+   "que": "La prisión preventiva es una medida mientras se investiga. No hay sentencia.",
+   "fecha": "2026-11-26",
+   "f": [
+    [
+     "CNN Chile",
+     "https://www.cnnchile.com/pais/formalizan-al-alcalde-de-rio-bueno-por-cohecho-agravado-y-lavado-de-activos-recibio-174-millones-en-su-cuenta/"
+    ],
+    [
+     "BioBioChile",
+     "https://www.biobiochile.cl/noticias/nacional/region-de-los-rios/2026/11/26/concejo-aprobo-por-unanimidad-renuncia-de-alcalde-de-rio-bueno-en-prision-preventiva-por-corrupcion.shtml"
+    ]
+   ]
+  },
+  {
+   "n": "Yanko Blumen",
+   "cargo": "Alcalde de Navidad, suspendido",
+   "ref": "comuna",
+   "idr": 6205,
+   "tipo": "Causa en un tribunal electoral",
+   "e": "sancion",
+   "d": "El Tribunal Electoral Regional de O'Higgins ordenó su remoción el 17 de julio de 2026 por faltas a la probidad. Apeló al Tribunal Calificador de Elecciones; en octubre el recurso seguía pendiente.",
+   "que": "La sanción no es definitiva mientras no se resuelva la apelación.",
+   "fecha": "2026-10-13",
+   "f": [
+    [
+     "El Rancagüino",
+     "https://www.elrancaguino.cl/2026/07/18/ter-destituye-a-alcalde-de-navidad-por-graves-faltas-a-la-probidad/"
+    ],
+    [
+     "El Tipógrafo",
+     "https://eltipografo.cl/2026/07/navidad-tribunal-electoral-remueve-al-alcalde-por-graves-faltas-a-la-probidad"
+    ]
+   ]
+  },
+  {
+   "n": "Víctor Angulo",
+   "cargo": "Alcalde de Llanquihue",
+   "ref": "comuna",
+   "idr": 10107,
+   "tipo": "Causa en un tribunal electoral",
+   "e": "sancion",
+   "d": "El Tribunal Calificador de Elecciones dejó sin efecto su destitución el 24 de abril de 2026 y la cambió por una suspensión de tres meses con la mitad del sueldo, por fallas en el control financiero del municipio.",
+   "que": "Es una decisión final: hubo sanción, pero mantiene el cargo.",
+   "fecha": "2026-04-24",
+   "f": [
+    [
+     "El Gong",
+     "https://elgong.cl/tricel-revoca-destitucion-de-alcalde-de-llanquihue-y-reduce-sancion-a-suspension/"
+    ]
+   ]
+  },
+  {
+   "n": "Juan Carlos Soto",
+   "cargo": "Exalcalde de San Pablo",
+   "ref": "comuna",
+   "idr": 10307,
+   "tipo": "Causa en un tribunal electoral",
+   "e": "sancion",
+   "d": "El Tribunal Electoral Regional de Los Lagos lo inhabilitó por cinco años el 12 de agosto de 2026, por cotizaciones previsionales impagas de funcionarios de educación. El fallo reconoce que parte de la deuda venía de antes.",
+   "que": "Es una sentencia de primera instancia; no encontramos si fue apelada.",
+   "fecha": "2026-08-18",
+   "f": [
+    [
+     "Noticias Los Ríos",
+     "https://www.noticiaslosrios.cl/2026/08/18/ter-de-los-lagos-inhabilita-por-cinco-anos-a-exalcalde-de-san-pablo-tras-acreditar-notable-abandono-de-deberes/"
+    ]
+   ]
+  },
+  {
+   "n": "Omar Norambuena",
+   "cargo": "Exalcalde de María Elena",
+   "ref": "comuna",
+   "idr": 2302,
+   "tipo": "Causa en un tribunal electoral",
+   "e": "sancion",
+   "d": "El Tribunal Electoral Regional de Antofagasta lo inhabilitó por cinco años el 28 de septiembre de 2026, por irregularidades en la gestión municipal. La sentencia fue apelada.",
+   "que": "La sanción no es definitiva mientras no se resuelva la apelación.",
+   "fecha": "2026-09-28",
+   "f": [
+    [
+     "Timeline",
+     "https://www.timeline.cl/tribunal-electoral-inhabilita-por-cinco-anos-a-exalcalde-de-maria-elena-por-notable-abandono-de-deberes-y-faltas-a-la-probidad/"
+    ]
+   ]
+  },
+  {
+   "n": "Alexis Pineda",
+   "cargo": "Alcalde de Loncoche",
+   "ref": "comuna",
+   "idr": 9109,
+   "tipo": "Causa en un tribunal electoral",
+   "e": "curso",
+   "d": "El Tribunal Electoral Regional de La Araucanía tramita desde 2024 una solicitud de destitución presentada por concejales. En noviembre de 2026 rechazó un recurso de la defensa y la causa avanza a su etapa final.",
+   "que": "El tribunal todavía no decide sobre el fondo.",
+   "fecha": "2026-11-18",
+   "f": [
+    [
+     "Araucanía Noticias",
+     "https://araucanianoticias.cl/2026/tribunal-electoral-rechaza-recurso-del-alcalde-de-loncoche-y-avanza-causa-de-destitucion/1128320140"
+    ]
+   ]
+  },
+  {
+   "n": "Iván Infante",
+   "cargo": "Alcalde de Pica",
+   "ref": "comuna",
+   "idr": 1405,
+   "tipo": "Causa en un tribunal electoral",
+   "e": "curso",
+   "d": "El Tribunal Electoral Regional de Tarapacá admitió a trámite en junio de 2026 una solicitud de destitución presentada por dos concejales.",
+   "que": "Es el inicio formal del proceso. No encontramos una sentencia.",
+   "fecha": "2026-06-09",
+   "f": [
+    [
+     "Radio Paulina",
+     "https://radiopaulina.cl/2026/06/09/ter-de-tarapaca-acoge-a-tramite-solicitud-para-destituir-a-alcalde-de-pica-por-abandono-de-deberes-y-faltas-graves-a-la-probidad"
+    ]
+   ]
+  },
+  {
+   "n": "Mario Meza",
+   "cargo": "Alcalde de Linares",
+   "ref": "comuna",
+   "idr": 7401,
+   "tipo": "Causa en un tribunal electoral",
+   "e": "curso",
+   "d": "El Tribunal Constitucional rechazó su requerimiento el 2 de septiembre de 2026, con lo que se reactivó la causa por notable abandono de deberes en el Tribunal Electoral Regional del Maule.",
+   "que": "El tribunal electoral todavía no dicta sentencia.",
+   "fecha": "2026-09-02",
+   "f": [
+    [
+     "Linares en Línea",
+     "https://www.linaresenlinea.cl/2026/09/02/tribunal-constitucional-rechaza-requerimiento-de-mario-meza-y-reactiva-causa-por-notable-abandono-de-deberes/"
+    ]
+   ]
+  },
+  {
+   "n": "Francisco Riquelme",
+   "cargo": "Exalcalde de Casablanca",
+   "ref": "comuna",
+   "idr": 5102,
+   "tipo": "Causa en un tribunal electoral",
+   "e": "favor",
+   "d": "El Tribunal Calificador de Elecciones desestimó en enero de 2026, de forma definitiva, la acusación por notable abandono de deberes en su contra.",
+   "que": "Quedó libre de la acusación.",
+   "fecha": "2026-01-31",
+   "f": [
+    [
+     "Epicentro Chile",
+     "https://www.epicentrochile.com/2026/01/31/tricel-desestima-acusacion-por-notable-abandono-de-deberes-contra-exalcalde-de-casablanca/"
+    ]
+   ]
+  }
+ ]
+}
